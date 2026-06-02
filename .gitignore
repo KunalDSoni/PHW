@@ -1,0 +1,6 @@
+# Incidental debug / verification artifacts (not part of the runnable project)
+home.html
+site-local-render.png
+animation-capture/
+__pycache__/
+.DS_Store
