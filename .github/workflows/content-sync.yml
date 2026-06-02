@@ -1,0 +1,71 @@
+name: PlanHappyWealth Content Sync
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # daily at 03:00 UTC
+  workflow_dispatch:       # manual "Run workflow" button
+    inputs:
+      force:
+        description: "Run even if the source content hasn't changed"
+        type: boolean
+        default: false
+
+# The default GITHUB_TOKEN needs these to push a branch and open a PR.
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: content-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r content_sync/requirements.txt
+
+      - name: Run content sync
+        env:
+          # Add this secret in Settings -> Secrets and variables -> Actions.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          python content_sync/sync.py ${{ (inputs.force && '--force') || '' }}
+
+      - name: Detect changes
+        id: diff
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Create Pull Request
+        if: steps.diff.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: content-sync/auto
+          delete-branch: true
+          commit-message: "content: sync from planhappywealth.com"
+          title: "Auto content sync: PlanHappyWealth update"
+          body: |
+            Automated **content-only** sync from ${{ vars.SOURCE_URL || 'https://planhappywealth.com/' }}.
+
+            - Only files under `content/**` were edited (code/config are guarded).
+            - Each edit is an exact, single-occurrence text replacement.
+            - See `content_sync/sync-report.json` in this PR for the applied/skipped log.
+
+            Review the diff before merging — this PR is the human gate.
+          labels: |
+            content-sync
+            automated

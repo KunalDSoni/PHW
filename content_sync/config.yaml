@@ -1,0 +1,41 @@
+# PlanHappyWealth Content Sync — configuration
+# The engine is source-agnostic; everything site-specific lives here.
+
+source_url: "https://planhappywealth.com/"
+
+# Which repo files the engine is ALLOWED to edit. Content only — never code.
+# Globs are matched relative to the repo root.
+editable_globs:
+  - "content/**/*.md"
+
+# Hard deny list (defense in depth on top of editable_globs). A change is
+# rejected if its target path matches any of these, regardless of globs.
+deny_globs:
+  - "**/*.py"
+  - "**/*.js"
+  - "**/*.mjs"
+  - "**/*.ts"
+  - "**/*.tsx"
+  - "**/*.jsx"
+  - "**/*.json"
+  - "**/*.yaml"
+  - "**/*.yml"
+  - "**/*.toml"
+  - "**/*.lock"
+  - "**/*.sh"
+  - ".github/**"
+  - "content_sync/**"
+
+# Model + generation settings (see content_sync/claude_transform.py)
+model: "claude-opus-4-8"
+effort: "high"
+max_tokens: 16000
+
+# Safety limits on a single run
+max_changes_per_run: 40
+# A proposed change is only applied if its `old` text occurs EXACTLY this many
+# times in the target file (1 == unambiguous). Anything else is skipped.
+required_old_occurrences: 1
+
+# Where drift-detection state is stored (relative to repo root)
+state_file: "content_sync/state/source-hash.json"
