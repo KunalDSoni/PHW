@@ -1,0 +1,1246 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome To Plan Happy Wealth</title>
+        <link rel="icon" href="Content/planhappywealth.com/Favicon/RealImage/7flogoplane.png">
+    <meta name="description" content="Welcome To Plan Happy Wealth">
+    <meta name="keywords" content="Welcome To Plan Happy Wealth">
+    <meta name="author" content="www.planhappywealth.com">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+    <script type="text/javascript">
+        $(window).load(function () {
+            $(".se-pre-con").fadeOut("slow");
+        });
+    </script>
+    <link href="assets/Css/loading.css" rel="stylesheet" type="text/css" />
+    <link href="Theme/10/assets/css/bootstrap.min.css" rel="stylesheet" type="text/css"/>
+    
+    
+    <script src="Theme/10/assets/js/bootstrap.min.js" type="text/javascript"></script>
+    <link href="Theme/10/assets/css/product-slider.css" rel="stylesheet" type="text/css"/>
+    <script src="Theme/10/assets/js/product-slider.js" type="text/javascript"></script>
+    <link href="Theme/10/assets/css/slider.css" rel="stylesheet" type="text/css"/>
+    <script src="Theme/10/assets/js/jquery.themepunch.plugins.min.js" type="text/javascript"></script>
+    <script src="Theme/10/assets/js/jquery.themepunch.revolution.min.js" type="text/javascript"></script>
+    <link href="https://fonts.googleapis.com/css?family=Roboto|Signika:400,600" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Anton|Bree+Serif|Fjalla+One|Oswald|Patua+One|Play|Roboto+Slab"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Dancing+Script|Lobster|Merriweather|Montserrat|Raleway:500"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <link href="Theme/10/assets/Theme10/DarkBlueTheme.css" rel="stylesheet" type="text/css" />
+    <link href="_css/mystyleFormenu.css" rel="stylesheet" type="text/css" />
+    <script src='Scripts/DisplayHome.Index.js' type="text/javascript"></script>
+    <link href="_css/headerassets/menustyles.css" rel="stylesheet" type="text/css" />
+    <script src="_css/headerassets/menuscript.js" type="text/javascript"></script>
+    <link href="_css/headerassets/headerstyle.css" rel="stylesheet" type="text/css" />
+    <link href="_css/headerassets/campainstye.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript">
+$(document).ready(function () {
+$(".clsmenu").load("/Home/Getmenu");
+});
+        function heightsEqualizer(selector) {
+            var elements = document.querySelectorAll(selector),
+                        max_height = 0,
+                        len = 0,
+                        i;
+            if ((elements) && (elements.length > 0)) {
+                len = elements.length;
+                for (i = 0; i < len; i++) { // get max height
+                    elements[i].style.height = ''; // reset height attr
+                    if (elements[i].clientHeight > max_height) {
+                        max_height = elements[i].clientHeight;
+                    }
+                }
+                for (i = 0; i < len; i++) { // set max height to all elements
+                    elements[i].style.height = max_height + 'px';
+                }
+            }
+        }
+        if (document.addEventListener) {
+            document.addEventListener('DOMContentLoaded', function () {
+                heightsEqualizer('.js-equal-height1');
+            });
+            window.addEventListener('resize', function () {
+                heightsEqualizer('.js-equal-height1');
+            });
+        }
+        setTimeout(function () { // set 1 second timeout for having all fonts loaded
+            heightsEqualizer('.js-equal-height1');
+        }, 1000);
+    </script>
+    <script type="text/javascript">
+        function heightsEqualizer(selector) {
+            var elements = document.querySelectorAll(selector),
+                        max_height = 0,
+                        len = 0,
+                        i;
+            if ((elements) && (elements.length > 0)) {
+                len = elements.length;
+                for (i = 0; i < len; i++) { // get max height
+                    elements[i].style.height = ''; // reset height attr
+                    if (elements[i].clientHeight > max_height) {
+                        max_height = elements[i].clientHeight;
+                    }
+                }
+                for (i = 0; i < len; i++) { // set max height to all elements
+                    elements[i].style.height = max_height + 'px';
+                }
+            }
+        }
+        if (document.addEventListener) {
+            document.addEventListener('DOMContentLoaded', function () {
+                heightsEqualizer('.js-equal-height2');
+            });
+            window.addEventListener('resize', function () {
+                heightsEqualizer('.js-equal-height2');
+            });
+        }
+        setTimeout(function () { // set 1 second timeout for having all fonts loaded
+            heightsEqualizer('.js-equal-height2');
+        }, 1000);
+    </script>
+    
+    <link href="Theme/10/assets/css/Anchordge.css" rel="stylesheet" type="text/css" />
+    <script src="valform/jquery.validate.min.js" type="text/javascript"></script>
+    <script>
+        // Wait for the DOM to be ready
+        $(document).ready(function () {
+
+            $("#myform").validate({
+                rules: {
+                    txtName: "required",
+
+                    txtMonthlyExpense: {
+                        required: true,
+                        digits: true
+                    },
+                    txtCurrentCostofHigherEducation: {
+                        required: true,
+                        digits: true
+                    },
+                    txtCurrentcostofMarriage: {
+                        required: true,
+                        digits: true
+                    },
+                    txtTotalOutstandingLoanamountasoftoday: {
+                        required: true,
+                        digits: true
+                    },
+                    txtCurrentLifeInsuranceCover: {
+                        required: true,
+                        digits: true
+                    },
+                    txtCurrentValueofInvestments: {
+                        required: true,
+                        digits: true
+                    }
+                },
+                messages: {
+                    txtMonthlyExpense: {
+                        number: 'Accept only number'
+                    },
+                    txtCurrentCostofHigherEducation: {
+                        number: 'Accept only number'
+                    },
+                    txtCurrentcostofMarriage: {
+                        number: 'Accept only number'
+                    },
+                    txtTotalOutstandingLoanamountasoftoday: {
+                        number: 'Accept only number'
+                    },
+                    txtCurrentLifeInsuranceCover: {
+                        number: 'Accept only number'
+                    },
+                    txtCurrentValueofInvestments: {
+                        number: 'Accept only number'
+                    }
+                },
+                submitHandler: function (form) {
+                    //var total_child = $("#txtNoofChild").val();
+                    //var childage2 = $("#txtChildAge2").val();
+                    //$("#txtChildAge2").val(childage2);
+                    //if (total_child == "1") {
+                    //    $(".childAge2").hide();
+                    //    $("#txtChildAge2").val(0);
+                    //}
+                    $.ajax({
+                        // async: false,
+                        url: '/Home/lifeinsurranceplanning1/',
+                        type: "Post",
+                        data: { txtName: $("#txtName").val(), txtCurrentAge: $("#txtCurrentAge").val(), txtSpouseAge: $("#txtSpouseAge").val(),
+                            txtSpouseLifeExpactancy: $("#txtSpouseLifeExpactancy").val(), txtNoofChild: $("#txtNoofChild").val(),
+                            txtChildAge1: $("#txtChildAge1").val(), txtChildAge2: $("#txtChildAge2").val(),
+                            txtHigherEducationAge: $("#txtHigherEducationAge").val(), txtMarriageAge: $("#txtMarriageAge").val(),
+                            txtMonthlyExpense: $("#txtMonthlyExpense").val(), txtInflation: $("#txtInflation").val(),
+                            txtRiskFreerateofreturn: $("#txtRiskFreerateofreturn").val(), txtReturnoninvestmentChildfuture: $("#txtReturnoninvestmentChildfuture").val(),
+                            txtCurrentCostofHigherEducation: $("#txtCurrentCostofHigherEducation").val(), txtCurrentcostofMarriage: $("#txtCurrentcostofMarriage").val(),
+                            txtTotalOutstandingLoanamountasoftoday: $("#txtTotalOutstandingLoanamountasoftoday").val(), txtCurrentLifeInsuranceCover: $("#txtCurrentLifeInsuranceCover").val(),
+                            txtCurrentValueofInvestments: $("#txtCurrentValueofInvestments").val()
+                        },
+                        //cache: false,
+                        //processData: false,
+
+                        success: function (result) {
+                            if (result.Mess_age == "Success") {
+                                $(".childAge2").show();
+                                $("#txtChildAge2").val(result.txtChildAge2);
+                               
+                                $('#myModal').modal('show');
+                                $("#Name").text(result.txtName);
+                                $("#CurrentAge").text(result.txtCurrentAge);
+                                $("#SpouseAge").text(result.txtSpouseAge);
+                                $("#SpouseLifeExpactancy").text(result.txtSpouseLifeExpactancy);
+                                $("#NoofChild").text(result.txtNoofChild);
+                                $("#ChildAge1").text(result.txtChildAge1 +" Years");
+                                $("#ChildAge2").text(result.txtChildAge2 +" Years");
+                                $("#HigherEducationAge").text(result.txtHigherEducationAge + " Years");
+                                $("#MarriageAge").text(result.txtMarriageAge + " Years");
+                                $("#MonthlyExpense ").text(result.txtMonthlyExpense);
+                                $("#Inflation ").text(result.txtInflation);
+                                $("#RiskFreerateofreturn ").text(result.txtRiskFreerateofreturn);
+                                $("#ReturnoninvestmentChildfuture ").text(result.txtReturnoninvestmentChildfuture);
+                                $("#CurrentCostofHigherEducation ").text(result.txtCurrentCostofHigherEducation);
+                                $("#CurrentcostofMarriage").text(result.txtCurrentcostofMarriage);
+                                $("#TotalOutstandingLoanamountasoftoday").text(result.txtTotalOutstandingLoanamountasoftoday);
+                                $("#CurrentLifeInsuranceCover").text(result.txtCurrentLifeInsuranceCover);
+                                $("#CurrentValueofInvestments").text(result.txtCurrentValueofInvestments);
+
+                                $("#CurrentMonthlyExpense").text(result.txtMonthlyExpense);
+                                $("#InflationOutput").text(result.txtInflation);
+                                $("#YearstillLifeExpectancyofspouse").text(result.txtYearstillLifeExpectancyofspouse);
+                                $("#CorpusrequiredforHouseHoldExpenses").text(result.txtCorpusrequiredforHouseHoldExpenses);
+                                $("#CurrentCostofHigherEducationChild1").text(result.txtCurrentCostofHigherEducationnewval);
+                                $("#FVofCostofEducationChild1").text(result.txtFVofCostofEducationChild1);
+                                $("#CurrentcostofMarriageChild1").text(result.txtCurrentcostofMarriagenewval);
+                                $("#FVofCostofMarriage").text(result.txtFVofCostofMarriage);
+                                $("#CurrentCostofHigherEducationChild2").text(result.txtCurrentCostofHigherEducationnewval);
+                                $("#FVofCostofEducationChild").text(result.txtFVofCostofEducationChild);
+                                $("#CurrentcostofMarriageChild2").text(result.txtCurrentcostofMarriagenewval);
+                                $("#FVofCostofMarriageval22").text(result.txtFVofCostofMarriageval22);
+                                $("#PVinvestmentEducationChild1").text(result.txtPVinvestmentEducationChild1);
+                                $("#PVinvestmentMarriageChild1").text(result.txtPVinvestmentMarriageChild1);
+                                $("#PVinvestmentEducationChild2").text(result.txtPVinvestmentEducationChild2);
+                                $("#PVinvestmentMarriageChild2").text(result.txtPVinvestmentMarriageChild2);
+                                $("#PVofallFutureNeed").text(result.txtPVofallFutureNeed);
+                                $("#TotalOutstandingLoanamountasoftodayOutput").text(result.txtTotalOutstandingLoanamountasoftodaynewval);
+                                $("#GrossCoveragereqruired").text(result.txtGrossCoveragereqruired);
+                                $("#CurrentLifeInsuranceCoverOutput").text(result.txtCurrentLifeInsuranceCover);
+                                $("#CurrentValueofInvestmentsOutput").text(result.txtCurrentValueofInvestmentsnewval);
+                                $("#NetCoveragerequiredfinal").text(result.txtNetCoveragerequiredfinal);
+
+                                $("#Displayname").text(result.Displayname);
+                                $("#DisplayEmailId").text(result.DisplayEmailId);
+                                $("#DisplayMobile").text(result.DisplayMobile);
+                                $("#Addresse").text(result.Addresse);
+                                $("#Websiteurl").text(result.Websiteurl);
+                                var domainName = window.location.hostname;
+                                $("#Websiteurl").attr("href", "/");
+                                $("#DisplayEmailId").attr("href", "mailto:" + result.DisplayEmailId);
+                                $('#br-logo').attr('src', 'https://newapps.anchoredge.in/branding/Content/CompleteProfile/RealImage/' + result.Logo);
+
+                                $("#YearstillLifeExpectancyofspousepdf").val(result.txtYearstillLifeExpectancyofspouse);
+                                $("#CorpusrequiredforHouseHoldExpensespdf").val(result.txtCorpusrequiredforHouseHoldExpenses);
+                                $("#CurrentCostofHigherEducationChild1pdf").val(result.txtCurrentCostofHigherEducationnewval);
+                                $("#FVofCostofEducationChild1pdf").val(result.txtFVofCostofEducationChild1);
+                                $("#CurrentcostofMarriageChild1pdf").val(result.txtCurrentcostofMarriagenewval);
+                                $("#FVofCostofMarriagepdf").val(result.txtFVofCostofMarriage);
+                                $("#CurrentCostofHigherEducationChild2pdf").val(result.txtCurrentCostofHigherEducationnewval);
+                                $("#FVofCostofEducationChildpdf").val(result.txtFVofCostofEducationChild);
+                                $("#CurrentcostofMarriageChild2pdf").val(result.txtCurrentcostofMarriagenewval);
+                                $("#FVofCostofMarriageval22pdf").val(result.txtFVofCostofMarriageval22);
+
+                                $("#PVinvestmentEducationChild1pdf").val(result.txtPVinvestmentEducationChild1);
+                                $("#PVinvestmentMarriageChild1pdf").val(result.txtPVinvestmentMarriageChild1);
+                                $("#PVinvestmentEducationChild2pdf").val(result.txtPVinvestmentEducationChild2);
+                                $("#PVinvestmentMarriageChild2pdf").val(result.txtPVinvestmentMarriageChild2);
+                                $("#PVofallFutureNeedpdf").val(result.txtPVofallFutureNeed);
+                                $("#TotalOutstandingLoanamountasoftodayOutputpdf").val(result.txtTotalOutstandingLoanamountasoftodaynewval);
+                                $("#GrossCoveragereqruiredpdf").val(result.txtGrossCoveragereqruired);
+                                $("#CurrentLifeInsuranceCoverOutputpdf").val(result.txtCurrentLifeInsuranceCover);
+                                $("#CurrentValueofInvestmentsOutputpdf").val(result.txtCurrentValueofInvestmentsnewval);
+                                $("#NetCoveragerequiredfinalpdf").val(result.txtNetCoveragerequiredfinal);
+                                if (result.txtNoofChild == "1") {
+                                    $(".childAge2").hide();                                    
+                                }
+                                //return false;
+                            }
+                            else {
+                                alert(result.Mess_age);
+                            }
+                        },
+                        failure: function (response) {
+                            alert(response.d);
+                        },
+                        error: function (response) {
+                            alert(response.d);
+                        }
+                    });
+
+                    // return false;
+                    // For submitting form remove return false; statement and comment from form.submit();
+                    //  form.submit();
+                }
+            });
+        });
+    </script>
+    <script>
+        // Wait for the DOM to be ready
+        $(document).ready(function () {
+
+            $("#myform1").validate({
+                rules: {
+                    txtsentEmail: "required",
+                    txtcaptcha: "required",
+                    txtMobileno: {
+                        required: true,
+                        digits: true
+                    }
+                },
+                messages: {
+                    txtMobileno: {
+                        number: 'Accept only number'
+                    }
+                },
+
+                submitHandler: function (form) {
+
+                    $.ajax({
+                        // async: false,
+                        url: '/Lifeinsurance/Lifepdf/',
+                        type: "Post",
+                        data: { txtsentEmail: $("#txtsentEmail").val(), txtMobileno: $("#txtMobileno").val(),
+                            txtName: $("#txtName").val(), txtCurrentAge: $("#txtCurrentAge").val(), txtSpouseAge: $("#txtSpouseAge").val(),
+                            txtSpouseLifeExpactancy: $("#txtSpouseLifeExpactancy").val(), txtNoofChild: $("#txtNoofChild").val(),
+                            txtChildAge1: $("#txtChildAge1").val(), txtChildAge2: $("#txtChildAge2").val(),
+                            txtHigherEducationAge: $("#txtHigherEducationAge").val(), txtMarriageAge: $("#txtMarriageAge").val(),
+                            txtMonthlyExpense: $("#txtMonthlyExpense").val(), txtInflation: $("#txtInflation").val(),
+                            txtRiskFreerateofreturn: $("#txtRiskFreerateofreturn").val(), txtReturnoninvestmentChildfuture: $("#txtReturnoninvestmentChildfuture").val(),
+                            txtCurrentCostofHigherEducation: $("#txtCurrentCostofHigherEducation").val(), txtCurrentcostofMarriage: $("#txtCurrentcostofMarriage").val(),
+                            txtTotalOutstandingLoanamountasoftoday: $("#txtTotalOutstandingLoanamountasoftoday").val(), txtCurrentLifeInsuranceCover: $("#txtCurrentLifeInsuranceCover").val(),
+                            txtCurrentValueofInvestments: $("#txtCurrentValueofInvestments").val(),
+                            YearstillLifeExpectancyofspousepdf: $("#YearstillLifeExpectancyofspousepdf").val(), CorpusrequiredforHouseHoldExpensespdf: $("#CorpusrequiredforHouseHoldExpensespdf").val(),
+                            CurrentCostofHigherEducationChild1pdf: $("#CurrentCostofHigherEducationChild1pdf").val(), FVofCostofEducationChild1pdf: $("#FVofCostofEducationChild1pdf").val(),
+                            CurrentcostofMarriageChild1pdf: $("#CurrentcostofMarriageChild1pdf").val(), FVofCostofMarriagepdf: $("#FVofCostofMarriagepdf").val(),
+                            CurrentCostofHigherEducationChild2pdf: $("#CurrentCostofHigherEducationChild2pdf").val(), FVofCostofEducationChildpdf: $("#FVofCostofEducationChildpdf").val(),
+                            CurrentcostofMarriageChild2pdf: $("#CurrentcostofMarriageChild2pdf").val(), FVofCostofMarriageval22pdf: $("#FVofCostofMarriageval22pdf").val(),
+                            PVinvestmentEducationChild1pdf: $("#PVinvestmentEducationChild1pdf").val(), PVinvestmentMarriageChild1pdf: $("#PVinvestmentMarriageChild1pdf").val(),
+                            PVinvestmentEducationChild2pdf: $("#PVinvestmentEducationChild2pdf").val(), PVinvestmentMarriageChild2pdf: $("#PVinvestmentMarriageChild2pdf").val(),
+                            PVofallFutureNeedpdf: $("#PVofallFutureNeedpdf").val(), TotalOutstandingLoanamountasoftodayOutputpdf: $("#TotalOutstandingLoanamountasoftodayOutputpdf").val(),
+                            GrossCoveragereqruiredpdf: $("#GrossCoveragereqruiredpdf").val(), CurrentLifeInsuranceCoverOutputpdf: $("#CurrentLifeInsuranceCoverOutputpdf").val(),
+                            CurrentValueofInvestmentsOutputpdf: $("#CurrentValueofInvestmentsOutputpdf").val(), NetCoveragerequiredfinalpdf: $("#NetCoveragerequiredfinalpdf").val(), CaptchaText: $("#txtcaptcha").val()
+                        },
+                        //cache: false,
+                        //processData: false,
+                        beforeSend: function () {
+                            $(".loadingimg").show();
+
+                        },
+                        success: function (result) {
+
+                            if (result.Mess_age == "Success") {
+                                $(".loadingimg").hide();
+                                $('#myModal').modal('hide');
+
+                                alert('Mail sent successfully');
+                            }
+                            else {
+                                alert(result.Mess_age);
+                            }
+                        },
+                        failure: function (response) {
+                            alert(response.d);
+                        },
+                        error: function (response) {
+                            alert(response.d);
+                        }
+                    });
+
+
+                }
+            });
+
+        });
+    </script>
+
+    <style type="text/css">
+        .Notshow
+        {
+            display: none !important;
+        }
+        #CaptchaInputText
+        {
+            border: 1px solid gray;
+        }
+    </style>
+
+
+
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $('.clstitle').html('Life Insurance Need Calculator');
+        });
+    </script>
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $.ajax({
+                async: false,
+                type: "Get",
+                url: '/Home/Getheaddata',
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+                success: function (result) {
+                    $('.clsimg').attr("src", "/Content/" + result.Domain_name + "/Logo/RealImage/" + result.Logo_name);
+                },
+                failure: function (response) {
+                    alert(response.d);
+                },
+                error: function (response) {
+                    alert(response.d);
+                }
+            });
+            
+            $(".testimonial1").load("/Home/GetTestimonial1");
+            $(".testimonial2").load("/Home/GetTestimonial2");
+            $(".testimonial3").load("/Home/GetTestimonial3");
+            $(".testimonial4").load("/Home/GetTestimonial4");
+            $(".product1").load("/Home/GetProduct1");
+            $(".product2").load("/Home/GetProduct2");
+            $(".client1").load("/Home/GetClient1");
+            $(".news1").load("/Home/GetNews1");
+            $(".news2").load("/Home/GetNews2");
+            $(".news3").load("/Home/GetNews3");
+            $(".blog1").load("/Home/Getblog1");
+        });
+    </script>
+</head>
+<body style="overflow-x: hidden;">
+    
+    <div style="display: none">
+        
+
+    </div>
+        <div class="displayrow">
+            <div class="sim-row ui-draggable" data-id="header-3"> <div class="container-fluid changebg5" id="header-design3" style="background-color: rgb(0, 0, 122);"> <div class="row"> <div class="container"> <div class="row"> <div class="col-sm-6"> <ul class="social"> <li> <div class="sim-row-edit" data-type="linkimage"> <a href="lifeinsuranceplanning.html#."> <img src="Content/planhappywealth.com/UploadedImage/RealImage/389312facebook%20-%20Copy.png" alt="" class="img-responsive"></a> </div> </li> <li> <div class="sim-row-edit" data-type="linkimage"> <a href="https://instagram.com/plan_happy_wealth?igshid=YmMyMTA2M2Y="> <img src="Content/planhappywealth.com/UploadedImage/RealImage/96instagram.png" alt="" class="img-responsive"></a> </div> </li> <li> <div class="sim-row-edit" data-type="linkimage"> <a href="https://www.linkedin.com/in/seema-kakade-3883a9a"> <img src="Content/planhappywealth.com/UploadedImage/RealImage/202359linkedin.png" alt="" class="img-responsive"></a> </div> </li> <li> <div class="sim-row-edit" data-type="linkimage"> <a href="lifeinsuranceplanning.html#."> <img src="Content/planhappywealth.com/UploadedImage/RealImage/233624youtube%20(3).png" alt="" class="img-responsive"></a> </div> </li> </ul> </div> <div class="col-sm-6"> <ul class="contact pull-right"> <li> <div class="icondiv"> <div class="icon sim-row-edit" data-type="icon" id="header-design3-icon1changeicon5" style="color: rgb(0, 0, 122); background-color: rgb(255, 255, 255);"> <i class="fa fa-phone"></i> </div> </div> <div class="textdiv"> <div class="sim-row-edit" data-type="editor"> <span style="color: #fff;">+91 9930061909</span> </div> </div> </li> <li> <div class="icondiv"> <div class="icon sim-row-edit" data-type="icon" id="header-design3-icon2changeicon5" style="color: rgb(0, 0, 122); background-color: rgb(255, 255, 255);"> <i class="fa fa-envelope"></i> </div> </div> <div class="textdiv"> <div class="sim-row-edit" data-type="editor"> <a style="color: #fff;" href="mailto:seemakakade@gmail.com">seemakakade@gmail.com</a> </div> </div> </li> </ul> </div> </div> </div> </div> </div> </div><div class="sim-row ui-draggable" data-id="header-19"> <div class="container-fluid changebg4" id="header-design19" style="background-color: #ffffff;"> <div class="row"> <div class="container"> <div class="row"> <div class="dth1920"> <div class="dch1920"> <div class="notshow" style="text-align: center;"> <img src="_content-images/header3-logo.png" alt=""> </div> <a href="Home/Index.html"> <img src="lifeinsuranceplanning.html" class="clsimg logop1920" alt=""> </a> </div> <div class="dch1920"> <div class="sim-row-edit" data-type="editor"><p style="text-align: center; font-size: 29px; color: #333333; padding: 0; margin: 0;font-family:lobster;"> AMFI-Registered Mutual Fund Distributor</p></div> </div> <div class="dch1920 text-right"> <span><a href="lifeinsuranceplanning.html#" class="sim-row-edit linh1920" data-type="linkborder" id="header-design19-link1" style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 122); border-color: rgb(0, 0, 122); border-width: 0.666667px; border-style: solid; border-radius: 4px; font-size: 15px;">Client Login</a> </span>&nbsp;<span><a href="detail/161079/contact-us.html" class="sim-row-edit linh1920" data-type="linkborder" id="header-design19-link2" style="color: rgb(255, 255, 255); background-color: rgb(254, 102, 1); border-color: rgb(254, 102, 1); border-width: 0.666667px; border-style: solid; border-radius: 4px; font-size: 15px;">Enquire Now</a> </span> </div> </div> </div> </div> </div> </div> </div><div class="sim-row ui-draggable" data-id="header-9"> <div class="container-fluid changebg5" id="header-design9" style="background-color: rgb(0, 0, 122);"> <div class="notshow text-center"> <img src="_images/header-ele9.jpg" style="display: inline-block !important;" class="img-responsive notshow" alt=""> </div> <div class="row"> <div class="container"> <div class="row"> <div class="col-md-12"> <div id="cssmenu" class="clsmenu headermenu7"> </div> </div> </div> </div> </div> </div> </div><div class="sim-row ui-draggable" data-id="subpage-4"> <div class="container-fluid hidetitles changebg6" id="subpage-design4" style="background-image: url(https://planhappywealth.com/&quot;/Content/planhappywealth.com/UploadedImage/RealImage/863136595title1.png&quot;);"> <div class="row" id="header-design4bg1"> <div class="container"> <div class="row"> <div class="col-md-12"> <div class="textspace text-center"> <h1 class="sim-row-edit clstitle" data-type="titlewithcolorsize" id="header-design4-title1" style="color: rgb(255, 255, 255); font-size: 30px; font-family: Roboto, sans-serif;"> Page Title</h1> </div> </div> </div> </div> </div> </div> </div>
+        </div>
+    <div class="clearfix">
+    </div>
+    <div class="fixedspace">
+        <div class="displayrow">
+            
+    <div class="loadingimg">
+        <img src="assets1/images/Popuploding.gif" alt="" />
+    </div>
+    <div class="modal fade" id="myModal" role="dialog" style="z-index: 9999;">
+        <div class="modal-dialog">
+            <!-- Modal content-->
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">
+                        &times;</button>
+                    <h4 class="modal-title">
+                        Dear <span id="Name"></span>
+                    </h4>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div>
+                                <form action="lifeinsuranceplanning.html" id='myform1' method='post'>
+                                    <div class="calc-dt">
+                                        <div class="calc-dc">
+                                            <input type="email" class="form-control" placeholder="Enter Email id" required="required"
+                                                   name="txtsentEmail" id="txtsentEmail" />
+                                        </div>
+                                        <div class="calc-dc">
+                                            <input type="text" class="form-control" placeholder="Enter Mobile No" id="txtMobileno"
+                                                   name="txtMobileno" />
+                                        </div>
+                                    </div>
+                                    <div class="calc-dt">
+                                        <div class="calc-dc">
+                                            <div style=" background: #efefef; text-align: center; padding:1px 4px; width: 100%; border-radius: 5px; border: 1px solid #cccccc; vertical-align: middle;">
+                                                <img src="home/ShowCaptchaImage" style="height: 30px; border-radius: 5px;" />
+                                            </div>
+                                        </div>
+                                        <div class="calc-dc">
+                                            <input type="text" class="form-control" placeholder="Enter Captcha" id="txtcaptcha"
+                                                   name="txtcaptcha" />
+                                        </div>
+                                        <div class="calc-dc">
+                                            <input type="submit" class="btn btn-info" value="Send Email" />
+                                        </div>
+                                    </div>
+                                </form>
+                                <div>
+                                    <p class="cltr-name2">
+                                        Your Life Insurance Need</p>
+                                    <hr />
+                                    <div class="table-responsive">
+                                        <table class="table outpt-table">
+                                            <tr>
+                                                <td>
+                                                    Current age
+                                                </td>
+                                                <td class="text-center">
+                                                    <span id="CurrentAge"></span>Years
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Spouse age
+                                                </td>
+                                                <td class="text-center">
+                                                    <span id="SpouseAge"></span>Years
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Spouse life expectancy
+                                                </td>
+                                                <td class="text-center">
+                                                    <span id="SpouseLifeExpactancy"></span>Years
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Total child
+                                                </td>
+                                                <td class="text-center">
+                                                    <span id="NoofChild"></span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Child 1 age
+                                                </td>
+                                                <td class="text-center">
+                                                    <span id="ChildAge1"></span>
+                                                </td>
+                                            </tr>
+                                            <tr class="childAge2">
+                                                <td>
+                                                    Child 2 age
+                                                </td>
+                                                <td class="text-center">
+                                                    <span id="ChildAge2"></span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Higher education age
+                                                </td>
+                                                <td class="text-center">
+                                                    <span id="HigherEducationAge"></span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Marriage age
+                                                </td>
+                                                <td class="text-center">
+                                                    <span id="MarriageAge"></span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Monthly expense
+                                                </td>
+                                                <td class="text-center">
+                                                    <i class="fa fa-inr" aria-hidden="true"></i><span id="MonthlyExpense"></span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Inflation
+                                                </td>
+                                                <td class="text-center">
+                                                    <span id="Inflation"></span>%
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Risk free rate of return
+                                                </td>
+                                                <td class="text-center">
+                                                    <span id="RiskFreerateofreturn"></span>%
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Return on investment for child future
+                                                </td>
+                                                <td class="text-center">
+                                                    <span id="ReturnoninvestmentChildfuture"></span>%
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Current cost of higher education
+                                                </td>
+                                                <td class="text-center">
+                                                    <i class="fa fa-inr" aria-hidden="true"></i><span id="CurrentCostofHigherEducation">
+                                                    </span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Current cost of marriage
+                                                </td>
+                                                <td class="text-center">
+                                                    <i class="fa fa-inr" aria-hidden="true"></i><span id="CurrentcostofMarriage"></span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Total outstanding loan amount as of today
+                                                </td>
+                                                <td class="text-center">
+                                                    <i class="fa fa-inr" aria-hidden="true"></i><span id="TotalOutstandingLoanamountasoftoday">
+                                                    </span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Current life insurance cover
+                                                </td>
+                                                <td class="text-center">
+                                                    <i class="fa fa-inr" aria-hidden="true"></i><span id="CurrentLifeInsuranceCover">
+                                                    </span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    Current value of investment
+                                                </td>
+                                                <td class="text-center">
+                                                    <i class="fa fa-inr" aria-hidden="true"></i><span id="CurrentValueofInvestments">
+                                                    </span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td colspan="2" style="background-color: #fff;">
+                                                        <p class="outpt-ttle">
+                                                            After entering your email id and mobile number, you will get your output automatically
+                                                            to your above email id.
+                                                        </p>
+                                                    <input type="hidden" id="YearstillLifeExpectancyofspousepdf" />
+                                                    <input type="hidden" id="CorpusrequiredforHouseHoldExpensespdf" />
+                                                    <input type="hidden" id="CurrentCostofHigherEducationChild1pdf" />
+                                                    <input type="hidden" id="FVofCostofEducationChild1pdf" />
+                                                    <input type="hidden" id="CurrentcostofMarriageChild1pdf" />
+                                                    <input type="hidden" id="FVofCostofMarriagepdf" />
+                                                    <input type="hidden" id="CurrentCostofHigherEducationChild2pdf" />
+                                                    <input type="hidden" id="CurrentCostofHigherEducationChild2pdf" />
+                                                    <input type="hidden" id="FVofCostofEducationChildpdf" />
+                                                    <input type="hidden" id="FVofCostofMarriageval22pdf" />
+                                                    <input type="hidden" id="PVinvestmentEducationChild1pdf" />
+                                                    <input type="hidden" id="PVinvestmentEducationChild2pdf" />
+                                                    <input type="hidden" id="PVinvestmentMarriageChild2pdf" />
+                                                    <input type="hidden" id="PVofallFutureNeedpdf" />
+                                                    <input type="hidden" id="CurrentcostofMarriageChild2pdf" />
+                                                    <input type="hidden" id="PVinvestmentMarriageChild1pdf" />
+                                                    <input type="hidden" id="TotalOutstandingLoanamountasoftodayOutputpdf" />
+                                                    <input type="hidden" id="GrossCoveragereqruiredpdf" />
+                                                    <input type="hidden" id="CurrentLifeInsuranceCoverOutputpdf" />
+                                                    <input type="hidden" id="CurrentValueofInvestmentsOutputpdf" />
+                                                    <input type="hidden" id="CurrentValueofInvestmentsOutputpdf" />
+                                                    <input type="hidden" id="NetCoveragerequiredfinalpdf" />
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </div>
+                                </div>
+                                <div class="brand-btm">
+                                    <img class="br-lgo" alt="Logo" id="br-logo" />
+                                    <div class="clearfix">
+                                    </div>
+                                    <div class="br-dtls">
+                                        <h4 class="br-nme" id="Displayname">
+                                        </h4>
+                                        <a class="br-eml" href="mailto:demo@yourdomain.com" id="DisplayEmailId"></a>
+                                        <h4 class="br-phn" id="DisplayMobile">
+                                        </h4>
+                                    </div>
+                                    <div class="brand-btm">
+                                        <p class="br-darr" id="Addresse">
+                                        </p>
+                                        <a class="br-eml" href="https://anchoredge.in" id="Websiteurl"></a>
+                                        <h4 class="dscl-mrttle">
+                                            Disclaimer
+                                        </h4>
+                                        <p class="dscl-dtls" style="text-align:center">
+                                            This calculation is for illustrative purposes only. Actual return may vary.<br />
+                                            Mutual Fund Investments are subject to market risks, please read all scheme related documents carefully.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">
+                        Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid" style="padding-bottom: 40px; padding-top: 40px;">
+        <div class="row">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-8">
+                        <form action="lifeinsuranceplanning.html" id='myform' method='post'>
+                        <table class="table table-striped">
+                            <tr>
+                                <td>
+                                    <div class="calc-div">
+                                        <div class="row">
+                                            <div class="col-sm-3">
+                                                <label class="ttl-e" style="white-space: nowrap;">
+                                                    Your name : <sup>*</sup></label>
+                                            </div>
+                                            <div class="col-sm-9">
+                                                <input type="text" class="form-control" name="txtName" id="txtName">
+                                                <span style="color:red">
+    Note : Only alphabetical character is allowed.
+</span>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="calc-div">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <label class="ttl-e">
+                                                    Current age : <sup>*</sup></label>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <div class="range-slider">
+                                                    <input class="range-slider__range" type="range" value="1" min="1" max="99">
+                                                    <input type="text" class="subbtn range-slider__value" readonly="readonly" id="txtCurrentAge">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="calc-div">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <label class="ttl-e">
+                                                    Spouse age : <sup>*</sup></label>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <div class="range-slider">
+                                                    <input class="range-slider__range" type="range" value="1" min="1" max="99">
+                                                    <input type="text" class="subbtn range-slider__value" readonly="readonly" id="txtSpouseAge">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="calc-div">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <label class="ttl-e">
+                                                    Spouse life expectancy : <sup>*</sup></label>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <div class="range-slider">
+                                                    <input class="range-slider__range" type="range" value="1" min="1" max="99">
+                                                    <input type="text" class="subbtn range-slider__value" readonly="readonly" id="txtSpouseLifeExpactancy">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="calc-div">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <label class="ttl-e">
+                                                    Total child : <sup>*</sup></label>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <div class="range-slider">
+                                                    <input class="range-slider__range" type="range" value="1" min="1" max="2">
+                                                    <input type="text" class="subbtn range-slider__value" readonly="readonly" id="txtNoofChild">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="calc-div">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <label class="ttl-e">
+                                                    Child 1 age : <sup>*</sup></label>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <div class="range-slider">
+                                                    <input class="range-slider__range" type="range" value="1" min="1" max="99">
+                                                    <input type="text" class="subbtn range-slider__value" readonly="readonly" id="txtChildAge1">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="calc-div">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <label class="ttl-e">
+                                                    Child 2 age : <sup>*</sup></label>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <div class="range-slider">
+                                                    <input class="range-slider__range" type="range" value="0" min="0" max="99">
+                                                    <input type="text" class="subbtn range-slider__value" readonly="readonly" id="txtChildAge2">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="calc-div">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <label class="ttl-e">
+                                                    Higher education age : <sup>*</sup></label>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <div class="range-slider">
+                                                    <input class="range-slider__range" type="range" value="16" min="16" max="50">
+                                                    <input type="text" class="subbtn range-slider__value" readonly="readonly" id="txtHigherEducationAge">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="calc-div">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <label class="ttl-e">
+                                                    Marriage age : <sup>*</sup></label>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <div class="range-slider">
+                                                    <input class="range-slider__range" type="range" value="18" min="18" max="99">
+                                                    <input type="text" class="subbtn range-slider__value" readonly="readonly" id="txtMarriageAge">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="calc-div">
+                                        <div class="row">
+                                            <div class="col-sm-5">
+                                                <label class="ttl-e">
+                                                    Current monthly expenses : <sup>*</sup></label>
+                                            </div>
+                                            <div class="col-sm-7">
+                                                <input type="text" class="form-control" name="txtMonthlyExpense" id="txtMonthlyExpense">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="calc-div">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <label class="ttl-e">
+                                                    Inflation : <sup>*</sup></label>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <div class="range-sliderper">
+                                                    <input class="range-slider__rangeper" type="range" value="6" min="4" max="15">
+                                                    <input type="text" class="subbtn range-slider__valueper" readonly="readonly" id="txtInflation">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="calc-div">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <label class="ttl-e">
+                                                    Risk free rate of return : <sup>*</sup></label>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <div class="range-sliderper">
+                                                    <input class="range-slider__rangeper" type="range" value="4" min="2" max="13">
+                                                    <input type="text" class="subbtn range-slider__valueper" readonly="readonly" id="txtRiskFreerateofreturn">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="calc-div">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <label class="ttl-e">
+                                                    Return on invest of child future : <sup>*</sup></label>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <div class="range-sliderper">
+                                                    <input class="range-slider__rangeper" type="range" value="4" min="4" max="20">
+                                                    <input type="text" class="subbtn range-slider__valueper" readonly="readonly" id="txtReturnoninvestmentChildfuture">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="calc-div">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <label class="ttl-e">
+                                                    Current cost of higher education : <sup>*</sup></label>
+                                            </div>
+                                            <div class="col-sm-6">
+                                                <input type="text" class="form-control" name="txtCurrentCostofHigherEducation" id="txtCurrentCostofHigherEducation">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="calc-div">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <label class="ttl-e">
+                                                    Current cost of marriage : <sup>*</sup></label>
+                                            </div>
+                                            <div class="col-sm-6">
+                                                <input type="text" class="form-control" name="txtCurrentcostofMarriage" id="txtCurrentcostofMarriage">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="calc-div">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <label class="ttl-e">
+                                                    Total outstanding loan amount as of today : <sup>*</sup></label>
+                                            </div>
+                                            <div class="col-sm-6">
+                                                <input type="text" class="form-control" name="txtTotalOutstandingLoanamountasoftoday"
+                                                    id="txtTotalOutstandingLoanamountasoftoday">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="calc-div">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <label class="ttl-e">
+                                                    Current life insurance cover : <sup>*</sup></label>
+                                            </div>
+                                            <div class="col-sm-6">
+                                                <input type="text" class="form-control" name="txtCurrentLifeInsuranceCover" id="txtCurrentLifeInsuranceCover">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="calc-div">
+                                        <div class="row">
+                                            <div class="col-sm-6">
+                                                <label class="ttl-e">
+                                                    Current value of investments : <sup>*</sup></label>
+                                            </div>
+                                            <div class="col-sm-6">
+                                                <input type="text" class="form-control" name="txtCurrentValueofInvestments" id="txtCurrentValueofInvestments">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                        </table>
+                        <div class="calc-div">
+                            <div class="row">
+                                <div class="col-md-5"></div>
+                                <div class="col-sm-3 text-center">
+                                    
+                                    <input type="submit" id="btnSave" value="Calculate" class="subbtn" />
+                                        
+                                </div>
+                            </div>
+                        </div>
+                        </form>
+                    </div>
+                    <div class="col-sm-4">
+    <div class="all-clctr">
+        <h3 class="title-clctr">
+            Calculators
+        </h3>
+        <ul class="rel_calctr">
+            <li>
+                <img src="_images/education.png" style="padding-right: 10px;" /><a href="childeducationcalculator.html">
+                    Dream
+                    Education Calculator
+                </a>
+            </li>
+            <li>
+                <img src="_images/merrage.png" style="padding-right: 10px;" /><a href="childmarriagecalculator.html">
+                    Grand Wedding Calculator
+                </a>
+            </li>
+            <li>
+                <img src="_images/car.png" style="padding-right: 10px;" /><a href="dremcarcalculator.html">
+                    Dream Car/Bike/Property Calculator
+                </a>
+            </li>
+            <li>
+                <img src="_images/Vacation.png" style="padding-right: 10px;" /><a href="dremvacationcalculator.html">
+                    Dream
+                    Vacation Calculator
+                </a>
+            </li>
+            <li>
+                <img src="_images/retirement.png" style="padding-right: 10px;" />
+                <a href="retirementplanningcalculator.html">Dream Retirement Calculator</a>
+            </li>
+            <li>
+                <img src="_images/lifeinsurance.png" style="padding-right: 10px;" />
+                <a href="lifeinsuranceplanning.html">Life Insurance Need Calculator</a>
+            </li>
+            <li>
+                <img src="_images/sip_cal_new.png" style="padding-right: 10px;" />
+                <a href="sipcalculator.html">SIP Calculator</a>
+            </li>
+            <li>
+                <img src="_images/lumpsum_cal_new.png" style="padding-right: 10px;" />
+                <a href="Lumpsumcalculator.html">Lumpsum Calculator</a>
+            </li>
+            
+            <li>
+                <img src="_images/cost_of_delay_cal_new.png" style="padding-right: 10px;" />
+                <a href="Costofdelaycalculator.html">Cost Of Delay Calculator</a>
+            </li>
+            <li>
+                <img src="_images/emi_cal_new.png" style="padding-right: 10px;" />
+                <a href="Emicalculator.html">EMI Calculator</a>
+            </li>
+            <li>
+                <img src="_images/limited_periad_cal_new.png" style="padding-right: 10px;" />
+                <a href="Limitedperiodsipcalculator.html">Limited Period SIP Calculator</a>
+            </li>
+            <li>
+                <img src="_images/homeloan_cal.png" style="padding-right: 10px;" />
+                <a href="Homeloansipcalculator.html">Home Loan SIP Calculator</a>
+            </li>
+            <li>
+                <img src="_images/siptopup_cal_new.png" style="padding-right: 10px;" />
+                <a href="Siptopupcalculator.html">SIP Top Up Calculator</a>
+            </li>
+            <li>
+                <img src="_images/birthday-cake.png" style="padding-right: 10px;" />
+                <a href="home/birthdaycalculator.html">Birthday SIP Calculator</a>
+            </li>
+            <li>
+                <img src="_images/amount.png" style="padding-right: 10px;" />
+                <a href="home/swpcalculator.html">SWP Calculator</a>
+            </li>
+        </ul>
+    </div>
+</div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="clearfix">
+    </div>
+    <script>
+        var rangeSlider = function () {
+            var slider = $('.range-slider'),
+                        range = $('.range-slider__range'),
+                        value = $('.range-slider__value');
+
+            slider.each(function () {
+
+                value.each(function () {
+                    var value = $(this).prev().attr('value');
+                    $(this).val(value);
+                });
+
+                range.on('input', function () {
+                    $(this).next('input[type=text]').val(this.value);
+                });
+            });
+        };
+        rangeSlider();
+    </script>
+    <script>
+        var rangeSliderper = function () {
+            var sliderper = $('.range-sliderper'),
+                        rangeper = $('.range-slider__rangeper'),
+                        valueper = $('.range-slider__valueper');
+
+            sliderper.each(function () {
+
+                valueper.each(function () {
+                    var valueper = $(this).prev().attr('value');
+                    $(this).val(valueper + '%');
+                });
+
+                rangeper.on('input', function () {
+                    $(this).next('input[type=text]').val(this.value + '%');
+                });
+            });
+        };
+        rangeSliderper();
+    </script>
+
+        </div>
+        <div class="clearfix">
+        </div>
+        <div class="displayrow">
+            <div class="sim-row ui-draggable" data-id="footer-13"> <div class="container-fluid changebg1" id="footer-design13" style="background-color: rgb(0, 0, 0);"> <div class="row"> <div class="container"> <div class="row flex13box hdcolor changebg2" id="footer-design13div1" style="background-color: rgb(0, 0, 122);"> <div class="colu13mn"> <div class="icon13div"> <div class="icon13 sim-row-edit" data-type="icon" id="footer-design13-icon1changeicon2" style="color: #ffffff; background-color: rgba(0,0,0,0.3);"> <i class="fa fa-building-o"></i> </div> </div> <div class="sim-row-edit" data-type="editor"> <p style="color: #ffffff;"> F 2708, Oberoi Splendor, JVLR, <br>Mumbai 400060</p> </div> </div> <div class="colu13mn"> <div class="icon13div"> <div class="icon13 sim-row-edit" data-type="icon" id="footer-design13-icon2changeicon2" style="color: #ffffff; background-color: rgba(0,0,0,0.3);"> <i class="fa fa-envelope-o"></i> </div> </div> <div class="sim-row-edit" data-type="editor"> <p style="color: #ffffff;"> <a href="mailto:seemakakade@gmail.com" style="color: #ffffff;">seemakakade@gmail.com</a></p> </div> </div> <div class="colu13mn"> <div class="icon13div"> <div class="icon13 sim-row-edit" data-type="icon" id="footer-design13-icon3changeicon2" style="color: #ffffff; background-color: rgba(0,0,0,0.3);"> <i class="fa fa-phone"></i> </div> </div> <div class="sim-row-edit" data-type="editor"> <p style="color: #ffffff;"> +91 9930061909</p></div> </div> </div> <div class="row"> <div class="col-md-12" style="margin-top: -10px;"> <div class="copyright"> <div class="sim-row-edit" data-type="editor"> <p style="color: #ffffff;"> Plan Happy Wealth © 2023 </p> </div> </div> <div class="social"> <ul> <li> <div class="sim-row-edit" data-type="linkimage"> <a href="lifeinsuranceplanning.html#."> <img src="Content/planhappywealth.com/UploadedImage/RealImage/389312facebook%20-%20Copy.png" alt="" class="img-responsive"></a> </div> </li> <li> <div class="sim-row-edit" data-type="linkimage"> <a href="https://instagram.com/plan_happy_wealth?igshid=YmMyMTA2M2Y="> <img src="Content/planhappywealth.com/UploadedImage/RealImage/96instagram.png" alt="" class="img-responsive"></a> </div> </li> <li> <div class="sim-row-edit" data-type="linkimage"> <a href="https://www.linkedin.com/in/seema-kakade-3883a9a"> <img src="Content/planhappywealth.com/UploadedImage/RealImage/202359linkedin.png" alt="" class="img-responsive"></a> </div> </li> <li> <div class="sim-row-edit" data-type="linkimage"> <a href="lifeinsuranceplanning.html#."> <img src="Content/planhappywealth.com/UploadedImage/RealImage/233624youtube%20(3).png" alt="" class="img-responsive"></a> </div> </li> </ul> </div> </div> </div> </div> </div> </div> </div>
+        </div>
+    </div>
+    <div class="clearfix">
+    </div>
+    <style>
+#mele-mydesign35 .pricediv1 {
+    display: table-cell;
+    width: 13%;
+    text-align: left;
+    border-right: 1px solid #c6c5c5;
+    padding: 37px;
+    vertical-align: middle;
+}
+</style>
+
+
+<script defer src="https://widget.tochat.be/bundle.js?key=d564d71a-7878-4268-a852-ef5df9960c56"></script>
+    <!-- Go to www.addthis.com/dashboard to customize your tools -->
+    <script type="text/javascript" src="https://s7.addthis.com/js/300/addthis_widget.js#pubid=ra-556be8b14694ce3d"></script>
+    <script type="text/javascript">
+        $(window).load(function () {
+            var mediasize = 991;
+            if ($(window).width() > mediasize) {
+                $("#cssmenu ul ul ul").each(function () {
+                    var link = $(this);
+                    var offset = link.offset();
+                    var menuleft = offset.left;
+                    var leftspace = menuleft + link.outerWidth();
+                    if (leftspace > $(window).width()) {
+                        $(this).addClass('menuspecclass');
+                    }
+                });
+            }
+            else if ($(window).width() <= mediasize) {
+                $("#cssmenu ul ul ul").each(function () {
+                    $(this).removeClass('menuspecclass');
+                });
+            }
+        });
+        $(window).resize(function () {
+            var mediasize = 991;
+            if ($(window).width() > mediasize) {
+                $("#cssmenu ul ul ul").each(function () {
+                    var link = $(this);
+                    var offset = link.offset();
+                    var menuleft = offset.left;
+                    var leftspace = menuleft + link.outerWidth();
+                    if (leftspace > $(window).width()) {
+                        $(this).addClass('menuspecclass');
+                    }
+                });
+            }
+            else if ($(window).width() <= mediasize) {
+                $("#cssmenu ul ul ul").each(function () {
+                    $(this).removeClass('menuspecclass');
+                });
+            }
+        });
+    </script>
+        <script type="text/javascript">
+                $(document).ready(function () {
+                    $('#ChildVerticalTab_1').easyResponsiveTabs({
+                        type: 'vertical',
+                        width: 'auto',
+                        fit: true,
+                        tabidentify: 'ver_1' // The tab groups identifier                    
+                    });
+                });
+            </script>
+<p style="font-size:12px; text-align:center;padding:0px;background: black;color: white;">
+    Image by <a href="https://www.freepik.com" style="color: white;">Freepik</a> |  Icon by <a href="https://www.flaticon.com"  style="color: white;">Flaticon</a>
+</p>
+</body>
+</html>

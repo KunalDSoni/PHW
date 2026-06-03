@@ -1,0 +1,5019 @@
+@import url('https://fonts.googleapis.com/css?family=Roboto+Condensed');
+.headermenu1 .logo
+{
+    display: none;
+}
+
+.headermenu1
+{
+    display: block;
+}
+
+.headermenu1 ul,
+.headermenu1 ul li,
+.headermenu1 ul li a,
+.headermenu1 #head-mobile 
+{
+    border: 0;
+    list-style: none;
+    line-height: 1;
+    display: block;
+    position: relative;
+    margin: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+.headermenu1:after,
+.headermenu1 > ul:after 
+{
+    content: ".";
+    display: block;
+    clear: both;
+    visibility: hidden;
+    line-height: 0;
+    height: 0
+}
+
+.headermenu1 #head-mobile 
+{
+    display: none
+}
+
+.headermenu1 > ul > li 
+{
+    float: left
+}
+
+.headermenu1 > ul > li
+{
+    padding: 20px 24px;
+}
+
+.headermenu1 > ul > li > a 
+{    
+    text-decoration: none;
+    color: rgba(255,255,255,0.8);
+    font-size: 18px;
+    background-color: rgba(0,0,0,0);
+    position: relative;
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+.headermenu1 > ul > li:hover > a
+{
+    color: rgba(255,255,255,1);
+}
+
+.headermenu1 > ul > li > a:before
+{
+    content: '';
+    display: block;
+    width: 0%;
+    height: 1px;
+    background-color: rgba(255,255,255,0.8);
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+}
+
+.headermenu1 > ul > li > a:hover:before
+{
+    width: 100%;
+    background-color: rgba(255,255,255,1);
+}
+
+.headermenu1 > ul > li.has-sub:after 
+{
+    position: absolute;
+    top: 21px;
+    right: 8px;
+    font-size: 14px;
+    font-family: FontAwesome;
+    content: '\f0d7';
+    color: rgba(255,255,255,0.8);
+}
+
+.headermenu1 > ul > li.has-sub:hover > a:after 
+{
+    color: rgba(255,255,255,1);
+}
+
+.headermenu1 ul ul 
+{
+    position: absolute;
+    left: 0;
+    opacity: 0;
+    z-index: -99;
+    visibility: hidden;
+    background-color: white;
+    border-top: 3px solid #b5b5b5;
+    border-radius: 2px 2px 0 0;
+    padding: 15px 0;
+    -webkit-transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+}
+
+.headermenu1 li:hover > ul 
+{
+    left: -1px;
+    opacity: 1;
+    z-index: 9999;
+    visibility: visible;
+    -webkit-transform: translate(0px, 20px);
+    -moz-transform: translate(0px, 20px);
+    -ms-transform: translate(0px, 20px);
+    transform: translate(0px, 20px);
+    -webkit-animation: anim1 0.3s linear;
+    -moz-animation: anim1 0.3s linear;
+    animation: anim1 0.3s linear;
+}
+
+@-webkit-keyframes anim1 
+{
+    from 
+    {
+        transform: translate(30px, 30px);
+    }
+    to {transform: translate(0px, 20px);}
+}
+
+@keyframes anim1 
+{
+    from 
+    {
+        transform: translate(30px, 30px);
+    }
+    to {transform: translate(0px, 20px);}
+}
+
+.headermenu1 li:hover > ul > li 
+{
+    height: auto;
+}
+
+.headermenu1 ul ul ul 
+{
+    margin-left: 101%;
+    top: -38px;
+}
+
+.headermenu1 .menuspecclass
+{
+    /*    margin-right: auto !important;
+        right: 100% !important;*/
+    margin-left: -101% !important;
+}
+
+.headermenu1 ul ul li a 
+{
+    min-width: 180px;
+    white-space: nowrap;
+    text-decoration: none;
+    color: #333333;
+    padding: 14px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+.headermenu1 ul ul li a:hover
+{
+    background: #f9f9f9;
+}
+
+.headermenu1 ul ul li.has-sub > a:after 
+{
+    position: absolute;
+    top: 14px;
+    right: 11px;
+    font-size: 14px;
+    font-family: FontAwesome;
+    content: '\f0da';
+    color: #333333;
+}
+
+.headermenu1 ul ul li.has-sub:hover > a:after 
+{
+    color: #333333;
+}
+
+
+
+
+@media screen and (max-width: 991px) {    
+    .headermenu1 .logo 
+    {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        float: none;
+        position: relative;
+        display: block;
+    }
+    .headermenu1 .logo a
+    {
+        color: white;
+        padding: 10px;
+        display: inline-block;
+        font-size: 16px;
+    }
+    .headermenu1 
+    {
+        width: 100%;
+        display: block !important;
+    }
+    .headermenu1 ul 
+    {
+        width: 100%;
+        display: none
+    }
+    .headermenu1 ul li 
+    {
+        width: 100%;
+        border-top: 1px solid #AFAFAF;
+    }
+    .headermenu1>ul>li:last-child
+    {
+        border-bottom: 1px solid #AFAFAF;
+    }
+    .headermenu1 ul ul li,
+    .headermenu1 li:hover > ul > li 
+    {
+        height: auto
+    }
+    .headermenu1 ul li a,
+    .headermenu1 ul ul li a 
+    {
+        width: 100%;
+        border-bottom: 0;
+    }
+    .headermenu1 > ul > li 
+    {
+        float: none;
+        padding: 15px 0 15px 10px;
+    }
+    .headermenu1 > ul > li > a:before
+    {
+        display: none;
+    }
+    .headermenu1 > ul > li.has-sub:after
+    {
+        display: none;
+    }
+    .headermenu1 ul ul li a 
+    {
+        padding-left: 25px
+    }
+    .headermenu1 ul ul ul li a 
+    {
+        padding-left: 35px
+    }
+    .headermenu1 ul ul li a 
+    {
+        color: #ffffff;
+        background: none;
+    }
+    .headermenu1 ul ul li:hover > a,
+    .headermenu1 ul ul li.active > a 
+    {
+        color: #ffffff;
+        background-color: transparent;
+    }
+    .headermenu1 ul ul,
+    .headermenu1 ul ul ul 
+    {
+        position: relative;
+        left: 0;
+        bottom: 0px;
+        top: 14px;
+        width: 100%;
+        transform: translate(0);
+        margin: 0;
+        text-align: left;
+        padding-bottom: 0px;
+        padding-top: 0px;
+        opacity: 1;
+        z-index: 1;
+        visibility: visible;
+        transition: all 0s ease-in-out;
+
+        background-color: transparent;
+        border: none;
+        padding: 0;
+    }
+    .headermenu1 ul ul ul 
+    {
+        top: 0px;
+    }
+    .headermenu1 li:hover > ul 
+    {
+        bottom: 0px;
+        transform: translate(0);
+        -webkit-animation: none;
+        -moz-animation: none;
+        animation: none;
+    }
+    .headermenu1 > ul > li.has-sub > a:after,
+    .headermenu1 > ul > li.has-sub > a:before,
+    .headermenu1 ul ul > li.has-sub > a:after,
+    .headermenu1 ul ul > li.has-sub > a:before 
+    {
+        display: none
+    }
+    .headermenu1 #head-mobile 
+    {
+        display: block;
+        padding: 12px;
+        color: #ddd;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 400;
+    }
+    .headermenu1 .ddmenu-button 
+    {
+        width: 55px;
+        height: 46px;
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        z-index: 8;
+    }
+    .headermenu1 .ddmenu-button:after 
+    {
+        position: absolute;
+        top: 22px;
+        right: 20px;
+        display: block;
+        height: 8px;
+        width: 20px;
+        border-top: 2px solid #ffffff;
+        border-bottom: 2px solid #ffffff;
+        content: ''
+    }
+    .headermenu1 .ddmenu-button:before 
+    {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        position: absolute;
+        top: 16px;
+        right: 20px;
+        display: block;
+        height: 2px;
+        width: 20px;
+        background: #ffffff;
+        content: ''
+    }
+    .headermenu1 .ddmenu-button.menu-opened:after 
+    {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        top: 23px;
+        border: 0;
+        height: 2px;
+        width: 19px;
+        background: #ffffff;
+        -webkit-transform: rotate(45deg);
+        -moz-transform: rotate(45deg);
+        -ms-transform: rotate(45deg);
+        -o-transform: rotate(45deg);
+        transform: rotate(45deg)
+    }
+    .headermenu1 .ddmenu-button.menu-opened:before 
+    {
+        top: 23px;
+        background: #ffffff;
+        width: 19px;
+        -webkit-transform: rotate(-45deg);
+        -moz-transform: rotate(-45deg);
+        -ms-transform: rotate(-45deg);
+        -o-transform: rotate(-45deg);
+        transform: rotate(-45deg)
+    }
+    .headermenu1 .submenu-button 
+    {
+        position: absolute;
+        z-index: 99;
+        right: 0;
+        top: 0;
+        display: block;
+        border-left: 1px solid #AFAFAF;
+        height: 100%;
+        width: 46px;
+        cursor: pointer
+    }
+    .headermenu1 .submenu-button.submenu-opened 
+    {
+        background: transparent;
+    }
+    .headermenu1 ul ul .submenu-button 
+    {
+        height: 100%;
+        width: 46px
+    }
+    .headermenu1 .submenu-button:after 
+    {
+        position: absolute;
+        top: 14px;
+        right: 19px;
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f0d7';
+        color: #ffffff;
+    }
+    .headermenu1 ul ul .submenu-button:after 
+    {
+        top: 14px;
+        right: 19px;
+    }
+    .headermenu1 .submenu-button.submenu-opened:after 
+    {
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f0d8';
+        color: #ffffff;
+    }
+}
+
+
+/*-----------------------------------------------------------------------------------------------------------------------------
+Header 2
+-----------------------------------------------------------------------------------------------------------------------------*/
+
+.headermenu2 .logo
+{
+    display: none;
+}
+
+.headermenu2
+{
+    display:-webkit-flex;
+    display:-webkit-box;
+    display:-moz-flex;
+    display:-moz-box;
+    display:-ms-flexbox;
+    display:flex;
+    -webkit-flex-flow: row wrap;
+    -moz-flex-flow: row wrap;
+    -ms-flex-flow: row wrap;
+    flex-flow: row wrap;
+    -webkit-justify-content: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+}
+
+.headermenu2 ul,
+.headermenu2 ul li,
+.headermenu2 ul li a,
+.headermenu2 #head-mobile 
+{
+    border: 0;
+    list-style: none;
+    line-height: 1;
+    display: block;
+    position: relative;
+    margin: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+.headermenu2:after,
+.headermenu2 > ul:after 
+{
+    content: ".";
+    display: block;
+    clear: both;
+    visibility: hidden;
+    line-height: 0;
+    height: 0
+}
+
+.headermenu2 #head-mobile 
+{
+    display: none
+}
+
+.headermenu2 > ul > li 
+{
+    float: left
+}
+
+.headermenu2 > ul > li
+{
+    float: left;
+}
+
+.headermenu2 > ul > li > a 
+{    
+    text-decoration: none;
+    padding: 22px 30px;
+    color: rgba(255,255,255,0.8);
+    font-size: 16px;
+    background-color: rgba(0,0,0,0);
+    position: relative;
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+}
+
+.headermenu2 > ul > li:hover > a
+{
+    color: rgba(255,255,255,1);
+}
+
+.headermenu2 > ul > li > a:before,
+.headermenu2 > ul > li > a:after
+{
+    content: '';
+    width: 10px;
+    height: 10px;
+    opacity: 0;
+    position: absolute;
+    display: inline-block;
+    border: 2px solid #ffffff;
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+}
+
+.headermenu2 > ul > li > a:before
+{
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border-width: 2px 0 0 2px;
+}
+
+.headermenu2 > ul > li > a:after
+{
+    right: 50%;
+    bottom: 50%;
+    transform: translate(-50%,-50%);
+    border-width: 0 2px 2px 0;
+}
+
+.headermenu2 > ul > li > a:hover:before
+{
+    opacity: 1;
+    top: 14px;
+    left: 14px;
+    transform: translate(0%,0%);
+}
+
+.headermenu2 > ul > li:hover > a:before
+{
+    opacity: 1;
+    top: 14px;
+    left: 14px;
+    transform: translate(0%,0%);
+}
+
+.headermenu2 > ul > li > a:hover:after
+{
+    opacity: 1;
+    right: 14px;
+    bottom: 14px;
+    transform: translate(0%,0%);
+}
+
+.headermenu2 > ul > li:hover > a:after
+{
+    opacity: 1;
+    right: 14px;
+    bottom: 14px;
+    transform: translate(0%,0%);
+}
+
+/*.headermenu2 > ul > li.has-sub:after 
+{
+    position: absolute;
+    top: 26px;
+    right: 8px;
+    font-size: 14px;
+    font-family: FontAwesome;
+    content: '\f0d7';
+    color: rgba(255,255,255,0.8);
+}
+
+.headermenu2 > ul > li.has-sub:hover > a:after 
+{
+    color: rgba(255,255,255,1);
+}*/
+
+.headermenu2 ul ul 
+{
+    position: absolute;
+    left: 0;
+    opacity: 0;
+    visibility: hidden;
+    background-color: rgba(0,0,0,0.8);
+    border-radius: 2px 2px 0 0;
+}
+
+.headermenu2 li:hover > ul 
+{
+    left: -1.1px;
+    opacity: 1;
+    z-index: 99;
+    visibility: visible;
+    -webkit-animation: headermenu2anim1 0.3s linear;
+    -moz-animation: headermenu2anim1 0.3s linear;
+    animation: headermenu2anim1 0.3s linear;
+}
+
+@-webkit-keyframes headermenu2anim1 
+{
+    from 
+    {
+        transform: translate(0px, 60px);
+    }
+    to 
+    {
+        transform: translate(0px, 0px);
+    }
+}
+
+@keyframes headermenu2anim1 
+{
+    from 
+    {
+        transform: translate(0px, 60px);
+    }
+    to 
+    {
+        transform: translate(0px, 0px);
+    }
+}
+
+.headermenu2 ul ul ul 
+{
+    margin-left: 101%;
+    top: 0px;
+}
+
+.headermenu2 .menuspecclass
+{
+    /*    margin-right: auto !important;
+        right: 100% !important;*/
+    margin-left: -101% !important;
+}
+
+.headermenu2 ul ul li a 
+{
+    min-width: 180px;
+    white-space: nowrap;
+    text-decoration: none;
+    color: #ffffff;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    padding: 14px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+}
+
+.headermenu2 ul ul li:last-child a
+{
+    border: none;
+}
+
+.headermenu2 ul ul li a:hover
+{
+    background-color: rgba(255,255,255,0.9);
+    color: #333333;
+}
+
+.headermenu2 ul ul li.has-sub > a:after 
+{
+    position: absolute;
+    top: 14px;
+    right: 11px;
+    font-size: 14px;
+    font-family: FontAwesome;
+    content: '\f0da';
+    color: #ffffff;
+}
+
+.headermenu2 ul ul li.has-sub:hover > a:after 
+{
+    color: #333333;
+}
+
+.headermenu2 ul ul li:hover > a
+{
+    background-color: rgba(255,255,255,0.9);
+    color: #333333;
+}
+
+@media screen and (max-width: 991px) {    
+    .headermenu2 .logo 
+    {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        float: none;
+        position: relative;
+        display: block;
+    }
+    .headermenu2 .logo a
+    {
+        color: white;
+        padding: 10px;
+        display: inline-block;
+        font-size: 16px;
+    }
+    .headermenu2 
+    {
+        width: 100%;
+        display: block !important;
+    }
+    .headermenu2 ul 
+    {
+        width: 100%;
+        display: none
+    }
+    .headermenu2 ul li 
+    {
+        width: 100%;
+        border-top: 1px solid #AFAFAF;
+    }
+    .headermenu2>ul>li:last-child
+    {
+        border-bottom: 0px solid #AFAFAF;
+    }
+    .headermenu2 ul ul li,
+    .headermenu2 li:hover > ul > li 
+    {
+        height: auto
+    }
+    .headermenu2 ul li a
+    {
+        width: 100%;
+        border-bottom: 0;
+        padding: 0;
+    }
+    .headermenu2 ul li a:before,.headermenu2 ul li a:after
+    {
+        display: none;
+    }
+    .headermenu2 ul ul li a 
+    {
+        width: 100%;
+        border-bottom: 0;
+    }
+    .headermenu2 > ul > li 
+    {
+        float: none;
+        padding: 15px 0 15px 10px;
+    }
+    .headermenu2 > ul > li > a:before
+    {
+        display: none;
+    }
+    .headermenu2 > ul > li.has-sub:after
+    {
+        display: none;
+    }
+    .headermenu2 ul ul li a 
+    {
+        padding-left: 25px
+    }
+    .headermenu2 ul ul ul li a 
+    {
+        padding-left: 35px
+    }
+    .headermenu2 ul ul li a 
+    {
+        color: #ffffff;
+        background: none;
+    }
+    .headermenu2 ul ul li:hover > a,
+    .headermenu2 ul ul li.active > a 
+    {
+        color: #ffffff;
+        background-color: transparent;
+    }
+    .headermenu2 ul ul,
+    .headermenu2 ul ul ul 
+    {
+        position: relative;
+        left: 0;
+        bottom: 0px;
+        top: 14px;
+        width: 100%;
+        transform: translate(0);
+        margin: 0;
+        text-align: left;
+        padding-bottom: 0px;
+        padding-top: 0px;
+        opacity: 1;
+        z-index: 1;
+        visibility: visible;
+        transition: all 0s ease-in-out;
+
+        background-color: transparent;
+        border: none;
+        padding: 0;
+    }
+    .headermenu2 ul ul ul 
+    {
+        top: 0px;
+    }
+    .headermenu2 li:hover > ul 
+    {
+        bottom: 0px;
+        left: 0;
+        transform: translate(0);
+        -webkit-animation: none;
+        -moz-animation: none;
+        animation: none;
+    }
+    .headermenu2 ul ul li.has-sub:hover > a
+    {
+        background-color: transparent;
+        color: white;
+    }
+    .headermenu2 > ul > li.has-sub > a:after,
+    .headermenu2 > ul > li.has-sub > a:before,
+    .headermenu2 ul ul > li.has-sub > a:after,
+    .headermenu2 ul ul > li.has-sub > a:before 
+    {
+        display: none
+    }
+    .headermenu2 #head-mobile 
+    {
+        display: block;
+        padding: 12px;
+        color: #ddd;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 400;
+    }
+    .headermenu2 .ddmenu-button 
+    {
+        width: 55px;
+        height: 46px;
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        z-index: 8;
+    }
+    .headermenu2 .ddmenu-button:after 
+    {
+        position: absolute;
+        top: 22px;
+        right: 20px;
+        display: block;
+        height: 8px;
+        width: 20px;
+        border-top: 2px solid #ffffff;
+        border-bottom: 2px solid #ffffff;
+        content: ''
+    }
+    .headermenu2 .ddmenu-button:before 
+    {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        position: absolute;
+        top: 16px;
+        right: 20px;
+        display: block;
+        height: 2px;
+        width: 20px;
+        background: #ffffff;
+        content: ''
+    }
+    .headermenu2 .ddmenu-button.menu-opened:after 
+    {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        top: 23px;
+        border: 0;
+        height: 2px;
+        width: 19px;
+        background: #ffffff;
+        -webkit-transform: rotate(45deg);
+        -moz-transform: rotate(45deg);
+        -ms-transform: rotate(45deg);
+        -o-transform: rotate(45deg);
+        transform: rotate(45deg)
+    }
+    .headermenu2 .ddmenu-button.menu-opened:before 
+    {
+        top: 23px;
+        background: #ffffff;
+        width: 19px;
+        -webkit-transform: rotate(-45deg);
+        -moz-transform: rotate(-45deg);
+        -ms-transform: rotate(-45deg);
+        -o-transform: rotate(-45deg);
+        transform: rotate(-45deg)
+    }
+    .headermenu2 .submenu-button 
+    {
+        position: absolute;
+        z-index: 99;
+        right: 0;
+        top: 0;
+        display: block;
+        border-left: 1px solid #AFAFAF;
+        height: 100%;
+        width: 46px;
+        cursor: pointer
+    }
+    .headermenu2 .submenu-button.submenu-opened 
+    {
+        background: transparent;
+    }
+    .headermenu2 ul ul .submenu-button 
+    {
+        height: 100%;
+        width: 46px
+    }
+    .headermenu2 .submenu-button:after 
+    {
+        position: absolute;
+        top: 14px;
+        right: 19px;
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f0d7';
+        color: #ffffff;
+    }
+    .headermenu2 ul ul .submenu-button:after 
+    {
+        top: 14px;
+        right: 19px;
+    }
+    .headermenu2 .submenu-button.submenu-opened:after 
+    {
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f0d8';
+        color: #ffffff;
+    }
+}
+
+
+
+
+
+
+/*-----------------------------------------------------------------------------------------------------------------------------
+Header 3
+-----------------------------------------------------------------------------------------------------------------------------*/
+.headermenu3 .logo
+{
+    display: none;
+}
+
+.headermenu3
+{
+    display: block;
+}
+
+.headermenu3 ul,
+.headermenu3 ul li,
+.headermenu3 ul li a,
+.headermenu3 #head-mobile 
+{
+    border: 0;
+    list-style: none;
+    line-height: 1;
+    display: block;
+    position: relative;
+    margin: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+.headermenu3:after,
+.headermenu3 > ul:after 
+{
+    content: ".";
+    display: block;
+    clear: both;
+    visibility: hidden;
+    line-height: 0;
+    height: 0
+}
+
+.headermenu3 #head-mobile 
+{
+    display: none
+}
+
+.headermenu3 > ul > li 
+{
+    float: left
+}
+
+.headermenu3 > ul > li > a 
+{    
+    text-decoration: none;
+    padding: 22px 20px;
+    color: #333333;
+    font-size: 16px;
+    position: relative;
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+}
+
+.headermenu3 > ul > li:hover > a
+{
+    color: #333333;
+}
+
+.headermenu3 > ul > li > a:before,
+.headermenu3 > ul > li > a:after
+{
+    content: '';
+    width: 34px;
+    height: 2px;
+    opacity: 0;
+    position: absolute;
+    display: inline-block;
+    background-color: #333333;
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+}
+
+.headermenu3 > ul > li > a:before
+{
+    top: 12px;
+    left: 0%;
+}
+
+.headermenu3 > ul > li > a:after
+{
+    right: 0%;
+    bottom: 12px;
+}
+
+.headermenu3 > ul > li > a:hover:before
+{
+    opacity: 1;
+    left: 100%;
+    transform: translateX(-130%);
+}
+
+.headermenu3 > ul > li:hover > a:before
+{
+    opacity: 1;
+    left: 100%;
+    transform: translateX(-130%);
+}
+
+.headermenu3 > ul > li > a:hover:after
+{
+    opacity: 1;
+    right: 100%;
+    transform: translateX(130%);
+}
+
+.headermenu3 > ul > li:hover > a:after
+{
+    opacity: 1;
+    right: 100%;
+    transform: translateX(130%);
+}
+
+/*.headermenu3 > ul > li.has-sub:after 
+{
+    position: absolute;
+    top: 26px;
+    right: 8px;
+    font-size: 14px;
+    font-family: FontAwesome;
+    content: '\f0d7';
+    color: rgba(255,255,255,0.8);
+}
+
+.headermenu3 > ul > li.has-sub:hover > a:after 
+{
+    color: rgba(255,255,255,1);
+}*/
+
+.headermenu3 ul ul 
+{
+    position: absolute;
+    left: 0;
+    opacity: 0;
+    visibility: hidden;
+    background-color: #ffffff;
+    border-radius: 2px 2px 0 0;
+    border-top: 2px solid #333333;
+    padding: 12px 0;
+    -webkit-box-shadow: 0 6px 12px rgba(0,0,0,.175);
+    box-shadow: 0 6px 12px rgba(0,0,0,.175);
+}
+
+.headermenu3 li:hover > ul 
+{
+    left: -0.6px;
+    opacity: 1;
+    z-index: 99;
+    visibility: visible;
+    -webkit-animation: headermenu3anim1 0.3s linear;
+    -moz-animation: headermenu3anim1 0.3s linear;
+    animation: headermenu3anim1 0.3s linear;
+}
+
+@-webkit-keyframes headermenu3anim1 
+{
+    from 
+    {
+        transform: translate(0px, 60px);
+    }
+    to 
+    {
+        transform: translate(0px, 0px);
+    }
+}
+
+@keyframes headermenu3anim1 
+{
+    from 
+    {
+        transform: translate(0px, 60px);
+    }
+    to 
+    {
+        transform: translate(0px, 0px);
+    }
+}
+
+.headermenu3 ul ul ul 
+{
+    margin-left: 101%;
+    top: 0px;
+}
+
+.headermenu3 .menuspecclass
+{
+    /*    margin-right: auto !important;
+        right: 100% !important;*/
+    margin-left: -101% !important;
+}
+
+.headermenu3 ul ul li a 
+{
+    min-width: 180px;
+    white-space: nowrap;
+    text-decoration: none;
+    color: #333333;
+    padding: 14px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+}
+
+.headermenu3 ul ul li:last-child a
+{
+    border: none;
+}
+
+.headermenu3 ul ul li a:hover
+{
+
+}
+
+.headermenu3 ul ul li:hover > a
+{
+    color: #333333;
+    padding-left: 26px;
+}
+
+.headermenu3 ul ul li.has-sub > a:after 
+{
+    position: absolute;
+    top: 14px;
+    right: 11px;
+    font-size: 14px;
+    font-family: FontAwesome;
+    content: '\f0da';
+    color: #333333;
+}
+
+.headermenu3 ul ul li.has-sub:hover > a:after 
+{
+    color: #333333;
+}
+
+@media screen and (max-width: 991px) {    
+    .headermenu3 .logo 
+    {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        float: none;
+        position: relative;
+        display: block;
+    }
+    .headermenu3 .logo a
+    {
+        color: #333333;
+        padding: 10px;
+        display: inline-block;
+        font-size: 16px;
+    }
+    .headermenu3 
+    {
+        width: 100%;
+        display: block !important;
+    }
+    .headermenu3 ul 
+    {
+        width: 100%;
+        display: none
+    }
+    .headermenu3 ul li 
+    {
+        width: 100%;
+        border-top: 1px solid #333333;
+    }
+    .headermenu3>ul>li:last-child
+    {
+        border-bottom: 0px solid #333333;
+    }
+    .headermenu3 ul ul li,
+    .headermenu3 li:hover > ul > li 
+    {
+        height: auto
+    }
+    .headermenu3 ul li a
+    {
+        width: 100%;
+        border-bottom: 0;
+        padding: 0;
+    }
+    .headermenu3 ul li a:before,.headermenu3 ul li a:after
+    {
+        display: none;
+    }
+    .headermenu3 ul ul li a 
+    {
+        width: 100%;
+        border-bottom: 0;
+    }
+    .headermenu3 > ul > li 
+    {
+        float: none;
+        padding: 15px 0 15px 10px;
+    }
+    .headermenu3 > ul > li > a:before
+    {
+        display: none;
+    }
+    .headermenu3 > ul > li.has-sub:after
+    {
+        display: none;
+    }
+    .headermenu3 ul ul li a 
+    {
+        padding-left: 25px;
+    }
+    .headermenu3 ul ul ul li a,.headermenu3 ul ul ul li a:hover,.headermenu3 ul ul ul li:hover a
+    {
+        padding-left: 35px
+    }
+    .headermenu3 ul ul li a 
+    {
+        color: #333333;
+        background: none;
+    }
+    .headermenu3 ul ul li:hover > a,
+    .headermenu3 ul ul li.active > a 
+    {
+        color: #333333;
+        padding-left: 25px;
+    }
+    .headermenu3 ul ul,
+    .headermenu3 ul ul ul 
+    {
+        position: relative;
+        left: 0;
+        bottom: 0px;
+        top: 14px;
+        width: 100%;
+        transform: translate(0);
+        margin: 0;
+        text-align: left;
+        padding-bottom: 0px;
+        padding-top: 0px;
+        opacity: 1;
+        z-index: 1;
+        visibility: visible;
+        transition: all 0s ease-in-out;
+
+        background-color: transparent;
+        border: none;
+        padding: 0;
+    }
+    .headermenu3 ul ul ul 
+    {
+        top: 0px;
+    }
+    .headermenu3 li:hover > ul 
+    {
+        bottom: 0px;
+        left: 0;
+        transform: translate(0);
+        -webkit-animation: none;
+        -moz-animation: none;
+        animation: none;
+    }
+    .headermenu3 ul ul li.has-sub:hover > a
+    {
+        background-color: transparent;
+        color: #333333;
+    }
+    .headermenu3 > ul > li.has-sub > a:after,
+    .headermenu3 > ul > li.has-sub > a:before,
+    .headermenu3 ul ul > li.has-sub > a:after,
+    .headermenu3 ul ul > li.has-sub > a:before 
+    {
+        display: none
+    }
+    .headermenu3 #head-mobile 
+    {
+        display: block;
+        padding: 12px;
+        color: #333333;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 400;
+    }
+    .headermenu3 .ddmenu-button 
+    {
+        width: 55px;
+        height: 46px;
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        z-index: 8;
+    }
+    .headermenu3 .ddmenu-button:after 
+    {
+        position: absolute;
+        top: 22px;
+        right: 20px;
+        display: block;
+        height: 8px;
+        width: 20px;
+        border-top: 2px solid #333333;
+        border-bottom: 2px solid #333333;
+        content: ''
+    }
+    .headermenu3 .ddmenu-button:before 
+    {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        position: absolute;
+        top: 16px;
+        right: 20px;
+        display: block;
+        height: 2px;
+        width: 20px;
+        background: #333333;
+        content: ''
+    }
+    .headermenu3 .ddmenu-button.menu-opened:after 
+    {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        top: 23px;
+        border: 0;
+        height: 2px;
+        width: 19px;
+        background: #333333;
+        -webkit-transform: rotate(45deg);
+        -moz-transform: rotate(45deg);
+        -ms-transform: rotate(45deg);
+        -o-transform: rotate(45deg);
+        transform: rotate(45deg)
+    }
+    .headermenu3 .ddmenu-button.menu-opened:before 
+    {
+        top: 23px;
+        background: #333333;
+        width: 19px;
+        -webkit-transform: rotate(-45deg);
+        -moz-transform: rotate(-45deg);
+        -ms-transform: rotate(-45deg);
+        -o-transform: rotate(-45deg);
+        transform: rotate(-45deg)
+    }
+    .headermenu3 .submenu-button 
+    {
+        position: absolute;
+        z-index: 99;
+        right: 0;
+        top: 0;
+        display: block;
+        border-left: 1px solid #333333;
+        height: 100%;
+        width: 46px;
+        cursor: pointer
+    }
+    .headermenu3 .submenu-button.submenu-opened 
+    {
+        background: transparent;
+    }
+    .headermenu3 ul ul .submenu-button 
+    {
+        height: 100%;
+        width: 46px
+    }
+    .headermenu3 .submenu-button:after 
+    {
+        position: absolute;
+        top: 14px;
+        right: 19px;
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f0d7';
+        color: #333333;
+    }
+    .headermenu3 ul ul .submenu-button:after 
+    {
+        top: 14px;
+        right: 19px;
+    }
+    .headermenu3 .submenu-button.submenu-opened:after 
+    {
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f0d8';
+        color: #333333;
+    }
+}
+
+
+
+
+
+/*-----------------------------------------------------------------------------------------------------------------------------
+Header 4
+-----------------------------------------------------------------------------------------------------------------------------*/
+.headermenu4 .logo
+{
+    display: none;
+}
+
+.headermenu4
+{
+    display: block;
+}
+
+.headermenu4 ul,
+.headermenu4 ul li,
+.headermenu4 ul li a,
+.headermenu4 #head-mobile 
+{
+    border: 0;
+    list-style: none;
+    line-height: 1;
+    display: block;
+    position: relative;
+    margin: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+.headermenu4:after,
+.headermenu4 > ul:after 
+{
+    content: ".";
+    display: block;
+    clear: both;
+    visibility: hidden;
+    line-height: 0;
+    height: 0
+}
+
+.headermenu4 #head-mobile 
+{
+    display: none
+}
+
+.headermenu4 > ul > li 
+{
+    float: left
+}
+
+.headermenu4 > ul > li > a 
+{    
+    text-decoration: none;
+    padding: 17px 22px;
+    color: #333333;
+    font-size: 15px;
+    position: relative;
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+}
+
+.headermenu4 > ul > li:hover > a
+{
+    background-color: #333333;
+    color: #ffffff;
+}
+
+.headermenu4 > ul > li.has-sub:after 
+{
+    position: absolute;
+    top: 17px;
+    right: 16px;
+    font-size: 14px;
+    font-family: FontAwesome;
+    content: '\f107';
+    color: #333333;
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+}
+
+.headermenu4 > ul > li.has-sub:hover:after 
+{
+    color: rgba(255,255,255,1);
+}
+
+.headermenu4 > ul > li.has-sub > a
+{
+    padding-right: 30px;
+}
+
+.headermenu4 ul ul 
+{
+    position: absolute;
+    left: 0;
+    opacity: 0;
+    visibility: hidden;
+    
+    background-color: #333333;
+    -webkit-box-shadow: 0 6px 12px rgba(0,0,0,.175);
+    box-shadow: 0 6px 12px rgba(0,0,0,.175);
+    -webkit-transition: all 0.6s ease-in-out;
+    -moz-transition: all 0.6s ease-in-out;
+    -o-transition: all 0.6s ease-in-out;
+    transition: all 0.6s ease-in-out;
+}
+
+.headermenu4 li:hover > ul 
+{
+    left: 0px;
+    opacity: 1;
+    z-index: 99;
+    
+    visibility: visible;
+    -webkit-transform-origin: bottom left;
+    -moz-transform-origin: bottom left;
+    -ms-transform-origin: bottom left;
+    transform-origin: bottom left;
+}
+
+.headermenu4 ul ul ul 
+{
+    margin-left: 100.2%;
+    top: 0px;
+}
+
+.headermenu4 .menuspecclass
+{
+    /*    margin-right: auto !important;
+        right: 100% !important;*/
+    margin-left: -101% !important;
+}
+
+.headermenu4 ul ul li a 
+{
+    min-width: 180px;
+    white-space: nowrap;
+    text-decoration: none;
+    color: #dddddd;
+    border-bottom: 1px solid rgba(150, 150, 150, 0.15);
+    padding: 11px 15px;
+    font-size: 13px;
+    font-weight: 500;
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+}
+
+.headermenu4 ul ul li:last-child a
+{
+    border: none;
+}
+
+.headermenu4 ul ul li a:hover
+{
+
+}
+
+.headermenu4 ul ul li:hover > a
+{
+    color: #ffffff;
+}
+
+.headermenu4 ul ul li.has-sub > a:after 
+{
+    position: absolute;
+    top: 10px;
+    right: 11px;
+    font-size: 13px;
+    font-family: FontAwesome;
+    content: '\f105';
+    color: #dddddd;
+}
+
+.headermenu4 ul ul li.has-sub:hover > a:after 
+{
+    color: #ffffff;
+}
+
+@media screen and (max-width: 991px) {    
+    .headermenu4 .logo 
+    {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        float: none;
+        position: relative;
+        display: block;
+    }
+    .headermenu4 .logo a
+    {
+        color: #333333;
+        padding: 10px;
+        display: inline-block;
+        font-size: 16px;
+    }
+    .headermenu4 
+    {
+        width: 100%;
+        display: block !important;
+    }
+    .headermenu4 ul 
+    {
+        width: 100%;
+        display: none
+    }
+    .headermenu4 ul li 
+    {
+        width: 100%;
+        border-top: 1px solid #333333;
+    }
+    .headermenu4>ul>li:last-child
+    {
+        border-bottom: 0px solid #333333;
+    }
+    .headermenu4 ul ul li,
+    .headermenu4 li:hover > ul > li 
+    {
+        height: auto
+    }
+    .headermenu4 ul li a
+    {
+        width: 100%;
+        border-bottom: 0;
+        padding: 15px 0 15px 10px;
+    }
+    .headermenu4 ul ul li a 
+    {
+        width: 100%;
+        border-bottom: 0;
+    }
+    .headermenu4 > ul > li 
+    {
+        float: none;
+    }
+    .headermenu4 > ul > li > a:before
+    {
+        display: none;
+    }
+    .headermenu4 > ul > li.has-sub:after
+    {
+        display: none;
+    }
+    .headermenu4 ul ul li a 
+    {
+        padding-left: 25px;
+    }
+    .headermenu4 ul ul ul li a,.headermenu4 ul ul ul li a:hover,.headermenu4 ul ul ul li:hover a
+    {
+        padding-left: 35px
+    }
+    .headermenu4 ul ul li a 
+    {
+        color: #333333;
+        background: none;
+    }
+    .headermenu4 ul ul li:hover > a,
+    .headermenu4 ul ul li.active > a 
+    {
+        color: #333333;
+    }
+    .headermenu4 ul ul,
+    .headermenu4 ul ul ul 
+    {
+        position: relative;
+        left: 0;
+        bottom: 0px;
+        top: 0px;
+        width: 100%;
+        transform: scale(1);
+        margin: 0;
+        text-align: left;
+        padding-bottom: 0px;
+        padding-top: 0px;
+        opacity: 1;
+        z-index: 1;
+        visibility: visible;
+        transition: all 0s ease-in-out;
+
+        background-color: transparent;
+        border: none;
+        padding: 0;
+    }
+    .headermenu4 ul ul ul 
+    {
+        top: 0px;
+    }
+    .headermenu4 li:hover > ul 
+    {
+        bottom: 0px;
+        left: 0;
+        transform: translate(0);
+        -webkit-animation: none;
+        -moz-animation: none;
+        animation: none;
+    }
+    .headermenu4 ul ul li.has-sub:hover > a
+    {
+        background-color: transparent;
+        color: #333333;
+    }
+    .headermenu4 > ul > li.has-sub > a:after,
+    .headermenu4 > ul > li.has-sub > a:before,
+    .headermenu4 ul ul > li.has-sub > a:after,
+    .headermenu4 ul ul > li.has-sub > a:before 
+    {
+        display: none
+    }
+    .headermenu4 #head-mobile 
+    {
+        display: block;
+        padding: 12px;
+        color: #333333;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 400;
+    }
+    .headermenu4 .ddmenu-button 
+    {
+        width: 55px;
+        height: 46px;
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        z-index: 8;
+    }
+    .headermenu4 .ddmenu-button:after 
+    {
+        position: absolute;
+        top: 22px;
+        right: 20px;
+        display: block;
+        height: 8px;
+        width: 20px;
+        border-top: 2px solid #333333;
+        border-bottom: 2px solid #333333;
+        content: ''
+    }
+    .headermenu4 .ddmenu-button:before 
+    {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        position: absolute;
+        top: 16px;
+        right: 20px;
+        display: block;
+        height: 2px;
+        width: 20px;
+        background: #333333;
+        content: ''
+    }
+    .headermenu4 .ddmenu-button.menu-opened:after 
+    {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        top: 23px;
+        border: 0;
+        height: 2px;
+        width: 19px;
+        background: #333333;
+        -webkit-transform: rotate(45deg);
+        -moz-transform: rotate(45deg);
+        -ms-transform: rotate(45deg);
+        -o-transform: rotate(45deg);
+        transform: rotate(45deg)
+    }
+    .headermenu4 .ddmenu-button.menu-opened:before 
+    {
+        top: 23px;
+        background: #333333;
+        width: 19px;
+        -webkit-transform: rotate(-45deg);
+        -moz-transform: rotate(-45deg);
+        -ms-transform: rotate(-45deg);
+        -o-transform: rotate(-45deg);
+        transform: rotate(-45deg)
+    }
+    .headermenu4 .submenu-button 
+    {
+        position: absolute;
+        z-index: 99;
+        right: 0;
+        top: 0;
+        display: block;
+        border-left: 1px solid #333333;
+        height: 100%;
+        width: 46px;
+        cursor: pointer
+    }
+    .headermenu4 .submenu-button.submenu-opened 
+    {
+        background: transparent;
+    }
+    .headermenu4 ul ul .submenu-button 
+    {
+        height: 100%;
+        width: 46px
+    }
+    .headermenu4 .submenu-button:after 
+    {
+        position: absolute;
+        top: 14px;
+        right: 19px;
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f107';
+        color: #c7c7c7;
+    }
+    .headermenu4 ul ul .submenu-button:after 
+    {
+        top: 8px;
+        right: 19px;
+    }
+    .headermenu4 .submenu-button.submenu-opened:after 
+    {
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f106';
+        color: #c7c7c7;
+    }
+}
+
+/*-----------------------------------------------------------------------------------------------------------------------------
+Header 7
+-----------------------------------------------------------------------------------------------------------------------------*/
+.headermenu7 .logo
+{
+    display: none;
+}
+
+.headermenu7
+{
+    display: block;
+}
+
+.headermenu7 ul,
+.headermenu7 ul li,
+.headermenu7 ul li a,
+.headermenu7 #head-mobile 
+{
+    border: 0;
+    list-style: none;
+    line-height: 1;
+    display: block;
+    position: relative;
+    margin: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+.headermenu7:after,
+.headermenu7 > ul:after 
+{
+    content: ".";
+    display: block;
+    clear: both;
+    visibility: hidden;
+    line-height: 0;
+    height: 0
+}
+
+.headermenu7 #head-mobile 
+{
+    display: none
+}
+
+.headermenu7 > ul > li 
+{
+    float: left
+}
+
+.headermenu7 > ul > li > a 
+{    
+    text-decoration: none;
+    padding: 20px 26px;
+    color: #ffffff;
+    font-size: 15px;
+    position: relative;
+    -webkit-transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+.headermenu7 > ul > li:hover > a
+{
+    background-color: rgba(255,255,255,0.1);
+    color: #ffffff;
+}
+
+.headermenu7 > ul > li.has-sub:after 
+{
+    position: absolute;
+    top: 20px;
+    right: 16px;
+    font-size: 14px;
+    font-family: FontAwesome;
+    content: '\f107';
+    color: #ffffff;
+    -webkit-transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+}
+
+.headermenu7 > ul > li.has-sub:hover:after 
+{
+    color: rgba(255,255,255,1);
+}
+
+.headermenu7 > ul > li.has-sub > a
+{
+    padding-right: 30px;
+}
+
+.headermenu7 ul ul 
+{
+    position: absolute;
+    left: 0;
+    opacity: 0;
+    visibility: hidden;
+    background-color: rgba(239,239,239,1);
+    -webkit-box-shadow: 0 6px 12px rgba(0,0,0,.175);
+    box-shadow: 0 6px 12px rgba(0,0,0,.175);
+    z-index: 99;
+    -webkit-transform: translateY(60px);
+    -moz-transform: translateY(60px);
+    -ms-transform: translateY(60px);
+    transform: translateY(60px);
+    -webkit-transition: all 0.6s ease-in-out;
+    -moz-transition: all 0.6s ease-in-out;
+    -o-transition: all 0.6s ease-in-out;
+    transition: all 0.6s ease-in-out;
+    -webkit-transition-delay: 0.6s;
+    -moz-transition-delay: 0.6s;
+    -o-transition-delay: 0.6s;
+    transition-delay: 0.6s;
+}
+
+.headermenu7 li:hover > ul 
+{
+    left: 0px;
+    opacity: 1;
+    z-index: 99;
+    visibility: visible;
+    -webkit-transform-origin: center center;
+    -moz-transform-origin: center center;
+    -ms-transform-origin: center center;
+    transform-origin: center center;
+    
+    -webkit-transform: translateY(0px);
+    -moz-transform: translateY(0px);
+    -ms-transform: translateY(0px);
+    transform: translateY(0px);
+    -webkit-transition-delay: 0s;
+    -moz-transition-delay: 0s;
+    -o-transition-delay: 0s;
+    transition-delay: 0s;
+}
+
+
+@-webkit-keyframes anim7
+{
+    from 
+    {        
+        -webkit-transform: scale(0);
+        -moz-transform: scale(0);
+        -ms-transform: scale(0);
+        transform: scale(0);
+    }
+    to 
+    {
+        -webkit-transform: scale(1);
+        -moz-transform: scale(1);
+        -ms-transform: scale(1);
+        transform: scale(1);
+    }
+}
+
+@keyframes anim7
+{
+    from 
+    {
+        -webkit-transform: scale(0);
+        -moz-transform: scale(0);
+        -ms-transform: scale(0);
+        transform: scale(0);
+    }
+    to 
+    {
+        -webkit-transform: scale(1);
+        -moz-transform: scale(1);
+        -ms-transform: scale(1);
+        transform: scale(1);
+    }
+}
+
+.headermenu7 ul ul ul 
+{
+    margin-left: 100.2%;
+    top: 0px;
+}
+
+.headermenu7 .menuspecclass
+{
+    /*    margin-right: auto !important;
+        right: 100% !important;*/
+    margin-left: -101% !important;
+}
+
+.headermenu7 ul ul li a 
+{
+    min-width: 180px;
+    white-space: nowrap;
+    text-decoration: none;
+    color: #333333;
+    border-bottom: 1px solid rgba(150, 150, 150, 0.15);
+    padding: 11px 15px;
+    font-size: 13px;
+    font-weight: 500;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+.headermenu7 ul ul li:last-child a
+{
+    border: none;
+}
+
+.headermenu7 ul ul li:hover > a
+{
+    color: #333333;
+    background-color: rgba(255,255,255,1)
+}
+
+.headermenu7 ul ul li.has-sub > a:after 
+{
+    position: absolute;
+    top: 10px;
+    right: 11px;
+    font-size: 13px;
+    font-family: FontAwesome;
+    content: '\f105';
+    color: #333333;
+}
+
+.headermenu7 ul ul li.has-sub:hover > a:after 
+{
+    color: #333333;
+}
+
+@media screen and (max-width: 991px) {    
+    .headermenu7 .logo 
+    {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        float: none;
+        position: relative;
+        display: block;
+    }
+    .headermenu7 .logo a
+    {
+        color: #ffffff;
+        padding: 10px;
+        display: inline-block;
+        font-size: 16px;
+    }
+    .headermenu7 
+    {
+        width: 100%;
+        display: block !important;
+    }
+    .headermenu7 ul 
+    {
+        width: 100%;
+        display: none
+    }
+    .headermenu7 ul li 
+    {
+        width: 100%;
+        border-top: 1px solid rgba(255,255,255,0.2);
+    }
+    .headermenu7>ul>li:last-child
+    {
+        border-bottom: 0px solid #333333;
+    }
+    .headermenu7 ul ul li,
+    .headermenu7 li:hover > ul > li 
+    {
+        height: auto
+    }
+    .headermenu7 ul li a
+    {
+        width: 100%;
+        border-bottom: 0;
+        padding: 15px 0 15px 10px;
+    }
+    .headermenu7 ul ul li a 
+    {
+        width: 100%;
+        border-bottom: 0;
+    }
+    .headermenu7 > ul > li 
+    {
+        float: none;
+    }
+    .headermenu7 > ul > li > a:before
+    {
+        display: none;
+    }
+    .headermenu7 > ul > li.has-sub:after
+    {
+        display: none;        
+    }
+    .headermenu7 ul ul li a 
+    {
+        padding-left: 25px;
+    }
+    .headermenu7 ul ul ul li a,.headermenu7 ul ul ul li a:hover,.headermenu7 ul ul ul li:hover a
+    {
+        padding-left: 35px
+    }
+    .headermenu7 ul ul li a 
+    {
+        color: #ffffff;
+        background: none;
+    }
+    .headermenu7 ul ul li:hover > a,
+    .headermenu7 ul ul li.active > a 
+    {
+        color: #ffffff;
+        background-color: rgba(255,255,255,0.1);
+    }
+    .headermenu7 ul ul,
+    .headermenu7 ul ul ul 
+    {
+        position: relative;
+        left: 0;
+        bottom: 0px;
+        top: 0px;
+        width: 100%;
+        transform: scale(1);
+        margin: 0;
+        text-align: left;
+        padding-bottom: 0px;
+        padding-top: 0px;
+        opacity: 1;
+        z-index: 1;
+        visibility: visible;
+        transition: all 0s ease-in-out;
+
+        background-color: transparent;
+        border: none;
+        padding: 0;
+    }
+    .headermenu7 ul ul ul 
+    {
+        top: 0px;
+    }
+    .headermenu7 li:hover > ul 
+    {
+        bottom: 0px;
+        left: 0;
+        transform: translate(0);
+        -webkit-animation: none;
+        -moz-animation: none;
+        animation: none;
+    }
+    .headermenu7 > ul > li.has-sub > a:after,
+    .headermenu7 > ul > li.has-sub > a:before,
+    .headermenu7 ul ul > li.has-sub > a:after,
+    .headermenu7 ul ul > li.has-sub > a:before 
+    {
+        display: none
+    }
+    .headermenu7 #head-mobile 
+    {
+        display: block;
+        padding: 12px;
+        color: #ffffff;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 400;
+    }
+    .headermenu7 .ddmenu-button 
+    {
+        width: 55px;
+        height: 46px;
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        z-index: 8;
+    }
+    .headermenu7 .ddmenu-button:after 
+    {
+        position: absolute;
+        top: 22px;
+        right: 20px;
+        display: block;
+        height: 8px;
+        width: 20px;
+        border-top: 2px solid #ffffff;
+        border-bottom: 2px solid #ffffff;
+        content: ''
+    }
+    .headermenu7 .ddmenu-button:before 
+    {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        position: absolute;
+        top: 16px;
+        right: 20px;
+        display: block;
+        height: 2px;
+        width: 20px;
+        background: #ffffff;
+        content: ''
+    }
+    .headermenu7 .ddmenu-button.menu-opened:after 
+    {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        top: 23px;
+        border: 0;
+        height: 2px;
+        width: 19px;
+        background: #ffffff;
+        -webkit-transform: rotate(45deg);
+        -moz-transform: rotate(45deg);
+        -ms-transform: rotate(45deg);
+        -o-transform: rotate(45deg);
+        transform: rotate(45deg)
+    }
+    .headermenu7 .ddmenu-button.menu-opened:before 
+    {
+        top: 23px;
+        background: #ffffff;
+        width: 19px;
+        -webkit-transform: rotate(-45deg);
+        -moz-transform: rotate(-45deg);
+        -ms-transform: rotate(-45deg);
+        -o-transform: rotate(-45deg);
+        transform: rotate(-45deg)
+    }
+    .headermenu7 .submenu-button 
+    {
+        position: absolute;
+        z-index: 99;
+        right: 0;
+        top: 0;
+        display: block;
+        border-left: 1px solid rgba(255,255,255,0.2);
+        height: 100%;
+        width: 46px;
+        cursor: pointer
+    }
+    .headermenu7 .submenu-button.submenu-opened
+    {
+        background: transparent;
+    }
+    .headermenu7 ul ul .submenu-button 
+    {
+        height: 100%;
+        width: 46px
+    }
+    .headermenu7 .submenu-button:after 
+    {
+        position: absolute;
+        top: 14px;
+        right: 19px;
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f107';
+        color: #ffffff;
+    }
+    .headermenu7 ul ul .submenu-button:after 
+    {
+        top: 8px;
+        right: 19px;
+    }
+    .headermenu7 .submenu-button.submenu-opened:after 
+    {
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f106';
+        color: #ffffff;
+    }
+}
+
+
+/*-----------------------------------------------------------------------------------------------------------------------------
+Header 14
+-----------------------------------------------------------------------------------------------------------------------------*/
+
+.headermenu14 .logo
+{
+    display: none;
+}
+
+.headermenu14
+{
+    display: block;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+.headermenu14 ul,
+.headermenu14 ul li,
+.headermenu14 ul li a,
+.headermenu14 #head-mobile {
+    border: 0;
+    list-style: none;
+    line-height: 1;
+    display: block;
+    position: relative;
+    margin: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+.headermenu14:after,
+.headermenu14 > ul:after {
+    content: ".";
+    display: block;
+    clear: both;
+    visibility: hidden;
+    line-height: 0;
+    height: 0
+}
+.headermenu14 #head-mobile {
+    display: none
+}
+.headermenu14 > ul > li {
+    float: left
+}
+.headermenu14 > ul > li > a {    
+    text-decoration: none;
+    color: #ffffff;
+    letter-spacing: .025em;
+    padding: 24px 18px;
+    font-size: 14px;
+    position: relative;
+    -webkit-transition: all 0.6s ease-in-out;
+    -moz-transition: all 0.6s ease-in-out;
+    -o-transition: all 0.6s ease-in-out;
+    transition: all 0.6s ease-in-out;
+}
+
+.headermenu14 > ul > li > a:before
+{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0px;
+    display: inline-block;
+    width: 0%;
+    height: 2px;
+    background-color: #ffffff;
+    -webkit-transition: all 0.6s ease-in-out;
+    -moz-transition: all 0.6s ease-in-out;
+    -o-transition: all 0.6s ease-in-out;
+    transition: all 0.6s ease-in-out;
+}
+
+.headermenu14 > ul > li:hover > a:before,
+.headermenu14 ul li.active a:before {
+    width: 100%;
+}
+
+.headermenu14 > ul > li.has-sub > a {
+    padding-right: 26px
+}
+
+.headermenu14 > ul > li.has-sub > a:after {
+    position: absolute;
+    top: 22px;
+    right: 6px;
+    font-size: 15px;
+    font-family: FontAwesome;
+    content: '\f107';
+    color: #ffffff;
+    -webkit-transition: all 0.6s ease-in-out;
+    -moz-transition: all 0.6s ease-in-out;
+    -o-transition: all 0.6s ease-in-out;
+    transition: all 0.6s ease-in-out;
+    -webkit-transition-delay: 1s;
+    -moz-transition-delay: 1s;
+    -o-transition-delay: 1s;
+    transition-delay: 1s;
+}
+
+.headermenu14 > ul > li.has-sub:hover > a:after 
+{
+    color: #ffffff;
+    -webkit-transform: rotate(180deg);
+    -moz-transform: rotate(180deg);
+    -ms-transform: rotate(180deg);
+    transform: rotate(180deg);
+    -webkit-transition-delay: 0s;
+    -moz-transition-delay: 0s;
+    -o-transition-delay: 0s;
+    transition-delay: 0s;
+}
+
+.headermenu14 > ul > li.has-sub > a:before
+{
+    -webkit-transition-delay: 1s;
+    -moz-transition-delay: 1s;
+    -o-transition-delay: 1s;
+    transition-delay: 1s;
+}
+
+.headermenu14 > ul > li.has-sub:hover > a:before
+{
+    -webkit-transition-delay: 0s;
+    -moz-transition-delay: 0s;
+    -o-transition-delay: 0s;
+    transition-delay: 0s;
+}
+
+.headermenu14 ul ul 
+{
+    z-index: 9999;
+    position: absolute;
+    left: auto;
+    opacity: 0;
+    visibility: hidden;
+    text-align: left;
+    background: #fff;
+    padding: 20px 25px 20px 25px;
+    margin-left: 0px;
+    box-shadow: 0 0 13px 0 rgba(0, 0, 0, 0.13);
+    -webkit-transform: translateY(30px);
+    -moz-transform: translateY(30px);
+    -ms-transform: translateY(30px);
+    transform: translateY(30px);
+    -webkit-transition: all 0.2s ease-in-out;
+    -moz-transition: all 0.2s ease-in-out;
+    -o-transition: all 0.2s ease-in-out;
+    transition: all 0.2s ease-in-out;
+    -webkit-transition-delay: 0.6s;
+    -moz-transition-delay: 0.6s;
+    -o-transition-delay: 0.6s;
+    transition-delay: 0.6s;
+}
+
+.headermenu14 li:hover > ul 
+{
+    left: auto;
+    visibility: visible;
+    opacity: 1;
+    -webkit-transform: translateY(1px);
+    -moz-transform: translateY(1px);
+    -ms-transform: translateY(1px);
+    transform: translateY(1px);
+    -webkit-transition-delay: 0s;
+    -moz-transition-delay: 0s;
+    -o-transition-delay: 0s;
+    transition-delay: 0s;
+}
+
+.headermenu14 ul ul li + li
+{
+    margin-top: 24px;
+}
+
+.headermenu14 ul ul li a
+{
+    min-width: 160px;
+    padding-right: 16px;
+    white-space: nowrap;
+    text-decoration: none;
+    color: #333333;
+    font-size: 14px;
+    position: relative;
+    -webkit-transition: all 0.6s ease-in-out;
+    -moz-transition: all 0.6s ease-in-out;
+    -o-transition: all 0.6s ease-in-out;
+    transition: all 0.6s ease-in-out;
+}
+
+.headermenu14 ul ul li a:before
+{
+    position: absolute;
+    top: -2px;
+    left: -4px;
+    content: '\f105';
+    font-family: 'FontAwesome';
+    font-size: 16px;
+    line-height: inherit;
+    color: #333333;
+    opacity: 0;
+    visibility: hidden;
+    -webkit-transition: all 0.6s ease-in-out;
+    -moz-transition: all 0.6s ease-in-out;
+    -o-transition: all 0.6s ease-in-out;
+    transition: all 0.6s ease-in-out;
+}
+
+.headermenu14 ul ul li a:hover
+{
+    padding-left: 16px;
+    padding-right: 0px;
+    color: #333333;
+}
+
+.headermenu14 ul ul li a:hover:before
+{
+    visibility: visible;
+    opacity: 1;
+    left: 0px;
+}
+
+.headermenu14 ul ul li.has-sub > a:after 
+{
+    position: absolute;
+    top: 14px;
+    right: 11px;
+    font-size: 14px;
+    font-family: FontAwesome;
+    content: '\f0da';
+    color: #ffffff;
+}
+
+.headermenu14 ul ul li.has-sub:hover > a:after 
+{
+    top: 14px;
+    height: 0;
+    color: #ffffff;
+}
+
+.headermenu14 ul ul ul 
+{
+    margin-left: 100%;
+    top: 0;
+    left: 25px;
+    -webkit-transform: translateY(-30px);
+    -moz-transform: translateY(-30px);
+    -ms-transform: translateY(-30px);
+    transform: translateY(-30px);
+    transition-delay: 1s;
+}
+
+.headermenu14 li li:hover > ul
+{
+    visibility: visible;
+    opacity: 1;
+    top: 0;
+    left: 25px;
+    -webkit-transform: translateY(0px);
+    -moz-transform: translateY(0px);
+    -ms-transform: translateY(0px);
+    transform: translateY(0px);
+    transition-delay: 0s;
+}
+
+.headermenu14 .menuspecclass,
+.headermenu14 li li:hover > ul.menuspecclass
+{
+    margin-right: auto !important;
+    right: calc( 100% + 25px ) !important;
+    margin-left: -100% !important;
+    left: auto !important;
+}
+
+
+
+
+@media screen and (max-width: 991px) {    
+    .headermenu14 .logo 
+    {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        float: none;
+        position: relative;
+        display: block;
+    }
+    .headermenu14 .logo a
+    {
+        color: white;
+        padding: 10px;
+        display: inline-block;
+        font-size: 16px;
+    }
+    .headermenu14 nav {
+        width: 100%;
+    }
+    .headermenu14 {
+        width: 100%;
+        display: block !important;
+    }
+    .headermenu14 ul {
+        width: 100%;
+        display: none
+    }
+    .headermenu14 ul li {
+        width: 100%;
+        border-top: 1px solid #AFAFAF;
+    }
+
+    .headermenu14 ul ul li,
+    .headermenu14 li:hover > ul > li {
+        height: auto
+    }
+    .headermenu14 ul li a,
+    .headermenu14 ul ul li a {
+        width: 100%;
+        border-bottom: 0;
+        padding: 14px 10px;
+    }
+    .headermenu14 ul li a:before
+    {
+        display: none;
+    }
+    .headermenu14 ul li:hover a
+    {
+        color: #ffffff;
+    }
+    .headermenu14 > ul > li {
+        float: none
+    }
+    .headermenu14 ul ul li a,#cssmenu ul ul li a:hover {
+        padding-left: 25px
+    }
+    .headermenu14 ul ul ul li a,#cssmenu ul ul ul li a:hover {
+        padding-left: 35px
+    }
+    .headermenu14 ul ul li a {
+        color: #ffffff;
+    }
+    .headermenu14 ul ul li:hover > a,
+    .headermenu14 ul ul li.active > a {
+        color: #ffffff;
+    }
+    .headermenu14 ul ul,
+    .headermenu14 ul ul ul {
+        position: relative;
+        left: 0;
+        bottom: 0px;
+        top: 0;
+        width: 100%;
+        transform: translateY(0);
+        margin: 0;
+        text-align: left;
+        padding-bottom: 0px;
+        padding-top: 0px;
+        opacity: 1;
+        z-index: 1;
+        visibility: visible;
+        border: none;
+        background: transparent;
+        padding: 0;
+        box-shadow: none;
+        transition: all 0s ease-in-out;
+    }
+
+    .headermenu14 ul ul li + li
+    {
+        margin: 0;
+    }
+
+    .headermenu14 li:hover > ul 
+    {
+        bottom: 0px;
+        left: 0 !important;
+        -webkit-transform: translateY(0px);
+        -moz-transform: translateY(0px);
+        -ms-transform: translateY(0px);
+        transform: translateY(0px); 
+    }
+    .headermenu14 > ul > li.has-sub > a:after,
+    .headermenu14 > ul > li.has-sub > a:before,
+    .headermenu14 ul ul > li.has-sub > a:after,
+    .headermenu14 ul ul > li.has-sub > a:before {
+        display: none
+    }
+    .headermenu14 #head-mobile {
+        display: block;
+        padding: 12px;
+        color: #ddd;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 400;
+    }
+    .headermenu14 .ddmenu-button {
+        width: 55px;
+        height: 46px;
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        z-index: 8;
+    }
+    .headermenu14 .ddmenu-button:after {
+        position: absolute;
+        top: 22px;
+        right: 20px;
+        display: block;
+        height: 8px;
+        width: 20px;
+        border-top: 2px solid #ffffff;
+        border-bottom: 2px solid #ffffff;
+        content: ''
+    }
+    .headermenu14 .ddmenu-button:before {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        position: absolute;
+        top: 16px;
+        right: 20px;
+        display: block;
+        height: 2px;
+        width: 20px;
+        background: #ffffff;
+        content: ''
+    }
+    .headermenu14 .ddmenu-button.menu-opened:after {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        top: 23px;
+        border: 0;
+        height: 2px;
+        width: 19px;
+        background: #ffffff;
+        -webkit-transform: rotate(45deg);
+        -moz-transform: rotate(45deg);
+        -ms-transform: rotate(45deg);
+        -o-transform: rotate(45deg);
+        transform: rotate(45deg)
+    }
+    .headermenu14 .ddmenu-button.menu-opened:before {
+        top: 23px;
+        background: #ffffff;
+        width: 19px;
+        -webkit-transform: rotate(-45deg);
+        -moz-transform: rotate(-45deg);
+        -ms-transform: rotate(-45deg);
+        -o-transform: rotate(-45deg);
+        transform: rotate(-45deg)
+    }
+    .headermenu14 .submenu-button {
+        position: absolute;
+        z-index: 99;
+        right: 0;
+        top: 0;
+        display: block;
+        border-left: 1px solid #ffffff;
+        height: 42px;
+        width: 46px;
+        cursor: pointer;
+    }
+    .headermenu14 ul ul .submenu-button
+    {
+        height: 42px;
+    }
+    .headermenu14 .submenu-button:after {
+        position: absolute;
+        top: 14px;
+        right: 19px;
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f107';
+        color: #ffffff;
+    }
+    .headermenu14 ul ul .submenu-button:after {
+        top: 14px;
+        right: 19px;
+    }
+    .headermenu14 .submenu-button.submenu-opened:after {
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f106';
+        color: #ffffff;
+    }
+    .headermenu14 > ul > li.has-sub > a
+    {
+        padding-right: 46px;
+    }
+
+    .headermenu14 > ul > li.has-sub:hover .submenu-button:after
+    {
+        color: #ffffff;
+    }
+}
+
+/*-----------------------------------------------------------------------------------------------------------------------------
+Header 15
+-----------------------------------------------------------------------------------------------------------------------------*/
+
+.headermenu15 .logo
+{
+    display: none;
+}
+
+.headermenu15
+{
+    display: block;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+.headermenu15 ul,
+.headermenu15 ul li,
+.headermenu15 ul li a,
+.headermenu15 #head-mobile {
+    border: 0;
+    list-style: none;
+    line-height: 1;
+    display: block;
+    position: relative;
+    margin: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+.headermenu15:after,
+.headermenu15 > ul:after {
+    content: ".";
+    display: block;
+    clear: both;
+    visibility: hidden;
+    line-height: 0;
+    height: 0
+}
+.headermenu15 #head-mobile {
+    display: none
+}
+.headermenu15 > ul > li {
+    float: left;
+    position: relative;
+    z-index: 9999;
+}
+.headermenu15 > ul > li > a {    
+    text-decoration: none;
+    color: #333333;
+    letter-spacing: .025em;
+    padding: 18px 24px;
+    font-size: 14px;
+    position: relative;
+
+    /*    -webkit-transition: all 0.6s ease-in-out;
+        -moz-transition: all 0.6s ease-in-out;
+        -o-transition: all 0.6s ease-in-out;
+        transition: all 0.6s ease-in-out;*/
+}
+
+.headermenu15 > ul > li:before,.headermenu15 > ul > li:after
+{
+    box-sizing: inherit;
+    content: '';
+    position: absolute;
+    border: 2px solid transparent;
+    width: 0;
+    height: 0;
+    z-index: -1;
+}
+
+.headermenu15 > ul > li:before
+{
+    top: 0;
+    left: 0;
+}
+
+.headermenu15 > ul > li:after
+{
+    bottom: 0;
+    right: 0;
+}
+
+.headermenu15 > ul > li:hover::before,.headermenu15 > ul > li:hover::after
+{
+    width: 100%;
+    height: 100%;
+}
+
+.headermenu15 > ul > li:hover::before
+{
+    border-top-color: #333333;
+    border-right-color: #333333;
+    transition: width 0.25s ease-out,
+        height 0.25s ease-out 0.25s;
+}
+
+.headermenu15 > ul > li:hover::after
+{
+    border-bottom-color: #333333;
+    border-left-color: #333333;
+    transition: border-color 0s ease-out 0.5s,
+        width 0.25s ease-out 0.5s,
+        height 0.25s ease-out 0.75s;
+}
+
+.headermenu15 ul ul 
+{
+    z-index: 9999;
+    position: absolute;
+    left: auto;
+    opacity: 0;
+    visibility: hidden;
+    text-align: left;
+    background: #f7f7f7;
+    padding: 20px 25px 20px 25px;
+    margin-left: 0px;
+    box-shadow: 0 0 13px 0 rgba(0, 0, 0, 0.13);
+    -webkit-transform-origin: 0 0;
+    -moz-transform-origin: 0 0;
+    -ms-transform-origin: 0 0;
+    transform-origin: 0 0;
+    -webkit-transform: scaleY(0.001);
+    -moz-transform: scaleY(0.001);
+    -ms-transform: scaleY(0.001);
+    transform: scaleY(0.001);
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+    -webkit-transition-delay: 0.1s;
+    -moz-transition-delay: 0.1s;
+    -o-transition-delay: 0.1s;
+    transition-delay: 0.1s;
+}
+
+.headermenu15 li:hover > ul 
+{
+    left: auto;
+    visibility: visible;
+    opacity: 1;    
+    -webkit-transform: scaleY(1);
+    -moz-transform: scaleY(1);
+    -ms-transform: scaleY(1);
+    transform: scaleY(1);
+    -webkit-transition-delay: 1s;
+    -moz-transition-delay: 1s;
+    -o-transition-delay: 1s;
+    transition-delay: 1s;
+}
+
+.headermenu15 ul ul li + li
+{
+    margin-top: 24px;
+}
+
+.headermenu15 ul ul li a
+{
+    min-width: 160px;
+    padding-right: 16px;
+    white-space: nowrap;
+    text-decoration: none;
+    color: #333333;
+    font-size: 14px;
+    position: relative;
+    -webkit-transition: all 0.6s ease-in-out;
+    -moz-transition: all 0.6s ease-in-out;
+    -o-transition: all 0.6s ease-in-out;
+    transition: all 0.6s ease-in-out;
+}
+
+.headermenu15 ul ul li a:before
+{
+    position: absolute;
+    top: -3px;
+    left: -4px;
+    content: '\f105';
+    font-family: 'FontAwesome';
+    font-size: 16px;
+    line-height: inherit;
+    color: #333333;
+    opacity: 0;
+    visibility: hidden;
+    -webkit-transition: all 0.6s ease-in-out;
+    -moz-transition: all 0.6s ease-in-out;
+    -o-transition: all 0.6s ease-in-out;
+    transition: all 0.6s ease-in-out;
+}
+
+.headermenu15 ul ul li a:hover
+{
+    padding-left: 16px;
+    padding-right: 0px;
+    color: #333333;
+}
+
+.headermenu15 ul ul li a:hover::before
+{
+    visibility: visible;
+    opacity: 1;
+    left: 0px;
+}
+
+.headermenu15 ul ul ul 
+{
+    margin-left: 100%;
+    top: 0;
+    left: 25px;
+    -webkit-transition-delay: 0.4s;
+    transition-delay: 0.4s;
+}
+
+.headermenu15 li li:hover > ul
+{
+    visibility: visible;
+    opacity: 1;
+    top: 0;
+    left: 25px;
+    -webkit-transition-delay: 0.2s;
+    transition-delay: 0.2s;
+}
+
+.headermenu15 .menuspecclass,
+.headermenu15 li li:hover > ul.menuspecclass
+{
+    margin-right: auto !important;
+    right: calc( 100% + 25px ) !important;
+    margin-left: -100% !important;
+    left: auto !important;
+}
+
+
+
+
+@media screen and (max-width: 991px) {    
+    .headermenu15 .logo 
+    {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        float: none;
+        position: relative;
+        display: block;
+        text-align: left;
+    }
+    .headermenu15 .logo a
+    {
+        color: #333333;
+        padding: 10px;
+        display: inline-block;
+        font-size: 16px;
+    }
+    .headermenu15 nav {
+        width: 100%;
+    }
+    .headermenu15 {
+        width: 100%;
+        display: block !important;
+        background: #efefef;
+    }
+    .headermenu15 ul {
+        width: 100%;
+        display: none
+    }
+    .headermenu15 ul li {
+        width: 100%;
+        border-top: 1px solid #333333;
+    }
+    .headermenu15 ul li:before,.headermenu15 ul li:after
+    {
+        display: none;
+    }
+
+    .headermenu15 ul ul li,
+    .headermenu15 li:hover > ul > li {
+        height: auto
+    }
+    .headermenu15 ul li a,
+    .headermenu15 ul ul li a {
+        width: 100%;
+        border-bottom: 0;
+        padding: 14px 10px;
+        text-align: left;
+    }
+    .headermenu15 ul li a:before
+    {
+        display: none;
+    }
+    .headermenu15 ul li:hover a
+    {
+        color: #333333;
+    }
+    .headermenu15 > ul > li {
+        float: none
+    }
+    .headermenu15 ul ul li a,#cssmenu ul ul li a:hover {
+        padding-left: 25px
+    }
+    .headermenu15 ul ul ul li a,#cssmenu ul ul ul li a:hover {
+        padding-left: 35px
+    }
+    .headermenu15 ul ul li a {
+        color: #333333;
+    }
+    .headermenu15 ul ul li:hover > a,
+    .headermenu15 ul ul li.active > a {
+        color: #333333;
+    }
+    .headermenu15 ul ul,
+    .headermenu15 ul ul ul {
+        position: relative;
+        left: 0;
+        bottom: 0px;
+        top: 0;
+        width: 100%;
+        transform: translateY(0);
+        margin: 0;
+        text-align: left;
+        padding-bottom: 0px;
+        padding-top: 0px;
+        opacity: 1;
+        z-index: 1;
+        visibility: visible;
+        border: none;
+        background: transparent;
+        padding: 0;
+        box-shadow: none;
+        transition: all 0s ease-in-out;
+        transition-delay: 0s;
+    }
+
+    .headermenu15 ul ul li + li
+    {
+        margin: 0;
+    }
+
+    .headermenu15 li:hover ul 
+    {
+        bottom: 0px;
+        left: 0 !important;
+        -webkit-transform: translateY(0px);
+        -moz-transform: translateY(0px);
+        -ms-transform: translateY(0px);
+        transform: translateY(0px); 
+        transition: all 0s ease-in-out;
+        transition-delay: 0s !important;
+    }
+    .headermenu15 > ul > li.has-sub > a:after,
+    .headermenu15 > ul > li.has-sub > a:before,
+    .headermenu15 ul ul > li.has-sub > a:after,
+    .headermenu15 ul ul > li.has-sub > a:before {
+        display: none
+    }
+    .headermenu15 #head-mobile {
+        display: block;
+        padding: 12px;
+        color: #333333;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 400;
+    }
+    .headermenu15 .ddmenu-button {
+        width: 55px;
+        height: 46px;
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        z-index: 8;
+    }
+    .headermenu15 .ddmenu-button:after {
+        position: absolute;
+        top: 22px;
+        right: 20px;
+        display: block;
+        height: 8px;
+        width: 20px;
+        border-top: 2px solid #333333;
+        border-bottom: 2px solid #333333;
+        content: ''
+    }
+    .headermenu15 .ddmenu-button:before {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        position: absolute;
+        top: 16px;
+        right: 20px;
+        display: block;
+        height: 2px;
+        width: 20px;
+        background: #333333;
+        content: ''
+    }
+    .headermenu15 .ddmenu-button.menu-opened:after {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        top: 23px;
+        border: 0;
+        height: 2px;
+        width: 19px;
+        background: #333333;
+        -webkit-transform: rotate(45deg);
+        -moz-transform: rotate(45deg);
+        -ms-transform: rotate(45deg);
+        -o-transform: rotate(45deg);
+        transform: rotate(45deg)
+    }
+    .headermenu15 .ddmenu-button.menu-opened:before {
+        top: 23px;
+        background: #333333;
+        width: 19px;
+        -webkit-transform: rotate(-45deg);
+        -moz-transform: rotate(-45deg);
+        -ms-transform: rotate(-45deg);
+        -o-transform: rotate(-45deg);
+        transform: rotate(-45deg)
+    }
+    .headermenu15 .submenu-button {
+        position: absolute;
+        z-index: 99;
+        right: 0;
+        top: 0;
+        display: block;
+        border-left: 1px solid #333333;
+        height: 42px;
+        width: 46px;
+        cursor: pointer;
+    }
+    .headermenu15 ul ul .submenu-button
+    {
+        height: 42px;
+    }
+    .headermenu15 .submenu-button:after {
+        position: absolute;
+        top: 14px;
+        right: 19px;
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f107';
+        color: #333333;
+    }
+    .headermenu15 ul ul .submenu-button:after {
+        top: 14px;
+        right: 19px;
+    }
+    .headermenu15 .submenu-button.submenu-opened:after {
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f106';
+        color: #333333;
+    }
+    .headermenu15 > ul > li.has-sub > a
+    {
+        padding-right: 46px;
+    }
+
+    .headermenu15 > ul > li.has-sub:hover .submenu-button:after
+    {
+        color: #333333;
+    }
+}
+
+/*-----------------------------------------------------------------------------------------------------------------------------
+Header 16
+-----------------------------------------------------------------------------------------------------------------------------*/
+
+.headermenu16 .logo
+{
+    display: none;
+}
+
+.headermenu16
+{
+    display: block;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+.headermenu16 ul,
+.headermenu16 ul li,
+.headermenu16 ul li a,
+.headermenu16 #head-mobile {
+    border: 0;
+    list-style: none;
+    line-height: 1;
+    display: block;
+    position: relative;
+    margin: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+.headermenu16:after,
+.headermenu16 > ul:after {
+    content: ".";
+    display: block;
+    clear: both;
+    visibility: hidden;
+    line-height: 0;
+    height: 0
+}
+.headermenu16 #head-mobile {
+    display: none
+}
+.headermenu16 > ul > li {
+    float: left;
+    z-index: 99;
+}
+.headermenu16 > ul > li > a {    
+    text-decoration: none;
+    color: #333333;
+    letter-spacing: .025em;
+    padding: 24px 18px;
+    font-size: 14px;
+    position: relative;
+}
+
+.headermenu16 > ul > li > a:before
+{
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: 0px;
+    display: inline-block;
+    width: 0%;
+    height: 2px;
+    background-color: #333333;
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+    -webkit-transition-delay: 0.6s;
+    transition-delay: 0.6s;
+}
+
+.headermenu16 > ul > li:hover > a:before,
+.headermenu16 ul li.active a:before {
+    width: 100%;
+    -webkit-transition-delay: 0s;
+    transition-delay: 0s;
+}
+
+.headermenu16 ul ul 
+{
+    z-index: 9999;
+    position: absolute;
+    left: auto;
+    opacity: 0;
+    visibility: hidden;
+    text-align: left;
+    background: #fff;
+    margin-left: 0px;
+    box-shadow: 0 0 8px 0 rgba(110, 123, 157, 0.5);
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+    -webkit-transition-delay: 0.6s;
+    transition-delay: 0.6s;
+
+    -webkit-animation: anim16reverse 0.4s linear 0.6s;
+    -moz-animation: anim16reverse 0.4s linear 0.6s;
+    animation: anim16reverse 0.4s linear 0.6s;
+}
+
+.headermenu16 li:hover > ul 
+{
+    left: 1px;
+    visibility: visible;
+    opacity: 1;
+    -webkit-transition-delay: 0s;
+    transition-delay: 0s;
+
+    -webkit-animation: anim16 0.4s linear 0s;
+    -moz-animation: anim16 0.4s linear 0s;
+    animation: anim16 0.4s linear 0s;
+}
+
+@-webkit-keyframes anim16 
+{
+    from 
+    {transform: translateX(100px);}
+    to {transform: translateX(1px);}
+}
+
+@keyframes anim16 
+{
+    from 
+    {transform: translateX(100px);}
+    to {transform: translateX(1px);}
+}
+
+@-webkit-keyframes anim16reverse
+{
+    from 
+    {transform: translateX(1px);}
+    to {transform: translateX(100px);}
+}
+
+@keyframes anim16reverse 
+{
+    from 
+    {transform: translateX(1px);}
+    to {transform: translateX(100px);}
+}
+
+.headermenu16 ul ul li a
+{
+    min-width: 200px;
+    white-space: nowrap;
+    text-decoration: none;
+    color: #333333;
+    font-size: 14px;
+    padding: 12px 40px 12px 22px;
+    background: #ffffff;
+    position: relative;
+    -webkit-transition: all 0.2s ease-in-out;
+    -moz-transition: all 0.2s ease-in-out;
+    -o-transition: all 0.2s ease-in-out;
+    transition: all 0.2s ease-in-out;
+}
+
+.headermenu16 ul ul li a:before
+{
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    content: '\f142';
+    font-family: 'FontAwesome';
+    font-size: 16px;
+    line-height: inherit;
+    color: #333333;
+    opacity: 0;
+    visibility: hidden;
+    -webkit-transform: scale(0);
+    -ms-transform: scale(0);
+    transform: scale(0);
+    -webkit-transition: all 0.2s ease-in-out;
+    -moz-transition: all 0.2s ease-in-out;
+    -o-transition: all 0.2s ease-in-out;
+    transition: all 0.2s ease-in-out;
+}
+
+.headermenu16 ul ul li a:hover
+{
+    padding-left: 40px;
+    padding-right: 8px;
+    color: #ffffff;
+    background-color: #333333;
+}
+
+.headermenu16 ul ul li a:hover::before
+{
+    visibility: visible;
+    opacity: 1;
+    left: 22px;
+    color: #ffffff;
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+}
+
+.headermenu16 ul ul ul 
+{
+    margin-left: 100%;
+    top: 0px;
+    left: 0;
+}
+
+.headermenu16 .menuspecclass,
+.headermenu16 li li:hover > ul.menuspecclass
+{
+    margin-right: auto !important;
+    right: calc( 100% + 25px ) !important;
+    margin-left: -100% !important;
+    left: auto !important;
+}
+
+
+
+
+@media screen and (max-width: 991px) {    
+    .headermenu16 {
+        width: 100%;
+        display: block !important;
+    }
+    .headermenu16 .logo 
+    {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        float: none;
+        position: relative;
+        display: block;
+        text-align: left;
+    }
+    .headermenu16 .logo a
+    {
+        color: #333333;
+        padding: 10px;
+        display: inline-block;
+        font-size: 16px;
+    }
+    .headermenu16 nav {
+        width: 100%;
+    }
+    .headermenu16 ul {
+        width: 100%;
+        display: none
+    }
+    .headermenu16 ul li {
+        width: 100%;
+        border-top: 1px solid #AFAFAF;
+    }
+
+    .headermenu16 ul ul li,
+    .headermenu16 li:hover > ul > li {
+        height: auto
+    }
+    .headermenu16 ul li a,
+    .headermenu16 ul ul li a {
+        width: 100%;
+        border-bottom: 0;
+        padding: 14px 10px;
+        text-align: left;
+    }
+    .headermenu16 ul li a:before
+    {
+        display: none;
+    }
+    .headermenu16 > ul > li {
+        float: none
+    }
+    .headermenu16 ul ul li a,#cssmenu ul ul li a:hover {
+        padding-left: 25px
+    }
+    .headermenu16 ul ul ul li a,#cssmenu ul ul ul li a:hover {
+        padding-left: 35px
+    }
+    .headermenu16 ul ul li a {
+        color: #333333;
+        background-color: transparent;
+    }
+    .headermenu16 ul li:hover a,
+    .headermenu16 ul ul li:hover > a,
+    .headermenu16 ul ul li.active > a {
+        color: #333333;
+        background-color: transparent;
+    }
+    .headermenu16 ul ul,
+    .headermenu16 ul ul ul {
+        position: relative;
+        left: 0;
+        bottom: 0px;
+        top: 0;
+        width: 100%;
+        -webkit-transform: none;
+        -moz-transform: none;
+        -ms-transform: none;
+        transform: none;
+        margin: 0;
+        text-align: left;
+        padding-bottom: 0px;
+        padding-top: 0px;
+        opacity: 1;
+        z-index: 1;
+        visibility: visible;
+        border: none;
+        background: transparent;
+        padding: 0;
+        box-shadow: none;
+        -webkit-transition: none;
+        -moz-transition: none;
+        -o-transition: none;
+        transition: none;
+        -webkit-animation: none;
+        -moz-animation: none;
+        animation: none;
+    }
+
+    .headermenu16 ul ul li
+    {
+        margin: 0;
+    }
+
+    .headermenu16 li:hover > ul 
+    {
+        bottom: 0px;
+        left: 0 !important;        
+        -webkit-transform: none;
+        -moz-transform: none;
+        -ms-transform: none;
+        transform: none;
+        -webkit-transition: none;
+        -moz-transition: none;
+        -o-transition: none;
+        transition: none;
+        -webkit-animation: none;
+        -moz-animation: none;
+        animation: none;
+    }
+    .headermenu16 > ul > li.has-sub > a:after,
+    .headermenu16 > ul > li.has-sub > a:before,
+    .headermenu16 ul ul > li.has-sub > a:after,
+    .headermenu16 ul ul > li.has-sub > a:before {
+        display: none
+    }
+    .headermenu16 #head-mobile {
+        display: block;
+        padding: 12px;
+        color: #333333;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 400;
+    }
+    .headermenu16 .ddmenu-button {
+        width: 55px;
+        height: 46px;
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        z-index: 8;
+    }
+    .headermenu16 .ddmenu-button:after {
+        position: absolute;
+        top: 22px;
+        right: 20px;
+        display: block;
+        height: 8px;
+        width: 20px;
+        border-top: 2px solid #333333;
+        border-bottom: 2px solid #333333;
+        content: ''
+    }
+    .headermenu16 .ddmenu-button:before {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        position: absolute;
+        top: 16px;
+        right: 20px;
+        display: block;
+        height: 2px;
+        width: 20px;
+        background: #333333;
+        content: ''
+    }
+    .headermenu16 .ddmenu-button.menu-opened:after {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        top: 23px;
+        border: 0;
+        height: 2px;
+        width: 19px;
+        background: #333333;
+        -webkit-transform: rotate(45deg);
+        -moz-transform: rotate(45deg);
+        -ms-transform: rotate(45deg);
+        -o-transform: rotate(45deg);
+        transform: rotate(45deg)
+    }
+    .headermenu16 .ddmenu-button.menu-opened:before {
+        top: 23px;
+        background: #333333;
+        width: 19px;
+        -webkit-transform: rotate(-45deg);
+        -moz-transform: rotate(-45deg);
+        -ms-transform: rotate(-45deg);
+        -o-transform: rotate(-45deg);
+        transform: rotate(-45deg)
+    }
+    .headermenu16 .submenu-button {
+        position: absolute;
+        z-index: 99;
+        right: 0;
+        top: 0;
+        display: block;
+        border-left: 1px solid #333333;
+        height: 42px;
+        width: 46px;
+        cursor: pointer;
+    }
+    .headermenu16 ul ul .submenu-button
+    {
+        height: 42px;
+    }
+    .headermenu16 .submenu-button:after {
+        position: absolute;
+        top: 14px;
+        right: 19px;
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f107';
+        color: #333333;
+    }
+    .headermenu16 ul ul .submenu-button:after {
+        top: 14px;
+        right: 19px;
+    }
+    .headermenu16 .submenu-button.submenu-opened:after {
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f106';
+        color: #333333;
+    }
+    .headermenu16 > ul > li.has-sub > a
+    {
+        padding-right: 46px;
+    }
+
+    .headermenu16 > ul > li.has-sub:hover .submenu-button:after
+    {
+        color: #333333;
+    }
+}
+
+/*-----------------------------------------------------------------------------------------------------------------------------
+Header 17
+-----------------------------------------------------------------------------------------------------------------------------*/
+
+.headermenu17 .logo
+{
+    display: none;
+}
+
+.headermenu17
+{
+    display: block;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+.headermenu17 ul,
+.headermenu17 ul li,
+.headermenu17 ul li a,
+.headermenu17 #head-mobile {
+    border: 0;
+    list-style: none;
+    line-height: 1;
+    display: block;
+    position: relative;
+    margin: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+.headermenu17:after,
+.headermenu17 > ul:after {
+    content: ".";
+    display: block;
+    clear: both;
+    visibility: hidden;
+    line-height: 0;
+    height: 0
+}
+.headermenu17 #head-mobile {
+    display: none
+}
+.headermenu17 > ul > li {
+    float: left;
+    position: relative;
+    z-index: 99;
+    margin-left: 1px;
+}
+
+.headermenu17 > ul > li > a 
+{    
+    text-decoration: none;
+    color: #333333;
+    letter-spacing: .025em;
+    padding: 12px 18px;
+    font-size: 14px;
+    position: relative;
+}
+
+.headermenu17 > ul > li:before,.headermenu17 > ul > li:after
+{
+    box-sizing: inherit;
+    content: '';
+    position: absolute;
+    border: 2px solid transparent;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    transform-origin: center;
+    z-index: -1;
+    transition-delay: 0.5s;
+}
+
+.headermenu17 > ul > li:before
+{
+    border-top: 2px solid #333333;
+    border-bottom: 2px solid #333333;
+    transform: scale3d(0,1,1);
+}
+
+.headermenu17 > ul > li:after
+{
+    border-left: 2px solid #333333;
+    border-right: 2px solid #333333;
+    transform: scale3d(1,0,1);
+}
+
+.headermenu17 > ul > li:hover::before,.headermenu17 > ul > li:hover::after
+{
+    -webkit-transform: scale3d(1,1,1);
+    transform: scale3d(1,1,1);
+    -webkit-transition: transform 0.5s;
+    transition: transform 0.5s;
+    -webkit-transition-delay: 0s;
+    transition-delay: 0s;
+}
+
+.headermenu17 ul ul 
+{
+    z-index: 9999;
+    position: absolute;
+    left: auto;
+    opacity: 0;
+    visibility: hidden;
+    text-align: left;
+    background: #fff;
+    margin-left: 0px;
+    -webkit-transform: translateY(60px);
+    transform: translateY(60px);
+    box-shadow: 0 0 8px 0 rgba(110, 123, 157, 0.5);
+    -webkit-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+    -webkit-transition-delay: 0.5s;
+    transition-delay: 0.5s;
+}
+
+.headermenu17 li:hover > ul 
+{
+    left: 0px;
+    -webkit-transform: translateY(10px);
+    transform: translateY(10px);
+    visibility: visible;
+    opacity: 1;
+    z-index: 9999;
+}
+
+.headermenu17 ul ul li a
+{
+    min-width: 200px;
+    white-space: nowrap;
+    text-decoration: none;
+    color: #333333;
+    font-size: 14px;
+    padding: 12px 10px 12px 20px;
+    border-bottom: 1px solid #eee;
+    background: #ffffff;
+    -webkit-transition: all 0.2s ease-in-out;
+    transition: all 0.2s ease-in-out;
+}
+
+.headermenu17 ul ul li a:hover
+{
+    padding-left: 30px;
+    padding-right: 8px;
+    color: #ffffff;
+    background-color: #333333;
+}
+
+.headermenu17 ul ul ul 
+{
+    margin-left: 100%;
+    top: 0px !important;
+    left: 0;
+    -webkit-transition-delay: 0.2s;
+    transition-delay: 0.2s;
+}
+
+.headermenu17 .menuspecclass,
+.headermenu17 li li:hover > ul.menuspecclass
+{
+    margin-right: auto !important;
+    right: calc( 100% + 0px ) !important;
+    margin-left: -100% !important;
+    left: auto !important;
+}
+
+
+
+
+@media screen and (max-width: 991px) {    
+    .headermenu17 {
+        width: 100%;
+        display: block !important;
+    }
+    .headermenu17 .logo 
+    {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        float: none;
+        position: relative;
+        display: block;
+    }
+    .headermenu17 .logo a
+    {
+        color: #333333;
+        padding: 10px;
+        display: inline-block;
+        font-size: 16px;
+    }
+    .headermenu17 nav {
+        width: 100%;
+    }
+    .headermenu17 ul {
+        width: 100%;
+        display: none
+    }
+    .headermenu17 ul li {
+        width: 100%;
+        border-top: 1px solid #AFAFAF;
+    }
+
+    .headermenu17 ul ul li,
+    .headermenu17 li:hover > ul > li {
+        height: auto
+    }
+    .headermenu17 ul li a,
+    .headermenu17 ul ul li a {
+        width: 100%;
+        border-bottom: 0;
+        padding: 14px 10px;
+    }
+    .headermenu17 ul li:before,.headermenu17 ul li:after
+    {
+        display: none;
+    }
+    .headermenu17 > ul > li {
+        float: none
+    }
+    .headermenu17 ul ul li a,#cssmenu ul ul li a:hover {
+        padding-left: 25px
+    }
+    .headermenu17 ul ul ul li a,#cssmenu ul ul ul li a:hover {
+        padding-left: 35px
+    }
+    .headermenu17 ul ul li a {
+        color: #333333;
+        background-color: transparent;
+    }
+    .headermenu17 ul li:hover a,
+    .headermenu17 ul ul li:hover > a,
+    .headermenu17 ul ul li.active > a {
+        color: #333333;
+        background-color: transparent;
+    }
+    .headermenu17 ul ul,
+    .headermenu17 ul ul ul {
+        position: relative;
+        left: 0;
+        bottom: 0px;
+        top: 0;
+        width: 100%;
+        -webkit-transform: none;
+        -moz-transform: none;
+        -ms-transform: none;
+        transform: none;
+        margin: 0;
+        text-align: left;
+        padding-bottom: 0px;
+        padding-top: 0px;
+        opacity: 1;
+        z-index: 1;
+        visibility: visible;
+        border: none;
+        background: transparent;
+        padding: 0;
+        box-shadow: none;
+        -webkit-transition: none;
+        -moz-transition: none;
+        -o-transition: none;
+        transition: none;
+        -webkit-animation: none;
+        -moz-animation: none;
+        animation: none;
+    }
+
+    .headermenu17 ul ul li
+    {
+        margin: 0;
+    }
+
+    .headermenu17 li:hover > ul 
+    {
+        bottom: 0px;
+        left: 0 !important;        
+        -webkit-transform: none;
+        -moz-transform: none;
+        -ms-transform: none;
+        transform: none;
+        -webkit-transition: none;
+        -moz-transition: none;
+        -o-transition: none;
+        transition: none;
+        -webkit-animation: none;
+        -moz-animation: none;
+        animation: none;
+    }
+    .headermenu17 > ul > li.has-sub > a:after,
+    .headermenu17 > ul > li.has-sub > a:before,
+    .headermenu17 ul ul > li.has-sub > a:after,
+    .headermenu17 ul ul > li.has-sub > a:before {
+        display: none
+    }
+    .headermenu17 #head-mobile {
+        display: block;
+        padding: 12px;
+        color: #333333;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 400;
+    }
+    .headermenu17 .ddmenu-button {
+        width: 55px;
+        height: 46px;
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        z-index: 8;
+    }
+    .headermenu17 .ddmenu-button:after {
+        position: absolute;
+        top: 22px;
+        right: 20px;
+        display: block;
+        height: 8px;
+        width: 20px;
+        border-top: 2px solid #333333;
+        border-bottom: 2px solid #333333;
+        content: ''
+    }
+    .headermenu17 .ddmenu-button:before {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        position: absolute;
+        top: 16px;
+        right: 20px;
+        display: block;
+        height: 2px;
+        width: 20px;
+        background: #333333;
+        content: ''
+    }
+    .headermenu17 .ddmenu-button.menu-opened:after {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        top: 23px;
+        border: 0;
+        height: 2px;
+        width: 19px;
+        background: #333333;
+        -webkit-transform: rotate(45deg);
+        -moz-transform: rotate(45deg);
+        -ms-transform: rotate(45deg);
+        -o-transform: rotate(45deg);
+        transform: rotate(45deg)
+    }
+    .headermenu17 .ddmenu-button.menu-opened:before {
+        top: 23px;
+        background: #333333;
+        width: 19px;
+        -webkit-transform: rotate(-45deg);
+        -moz-transform: rotate(-45deg);
+        -ms-transform: rotate(-45deg);
+        -o-transform: rotate(-45deg);
+        transform: rotate(-45deg)
+    }
+    .headermenu17 .submenu-button {
+        position: absolute;
+        z-index: 99;
+        right: 0;
+        top: 0;
+        display: block;
+        border-left: 1px solid #afafaf;
+        height: 42px;
+        width: 46px;
+        cursor: pointer;
+    }
+    .headermenu17 ul ul .submenu-button
+    {
+        height: 42px;
+    }
+    .headermenu17 .submenu-button:after {
+        position: absolute;
+        top: 14px;
+        right: 19px;
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f107';
+        color: #333333;
+    }
+    .headermenu17 ul ul .submenu-button:after {
+        top: 14px;
+        right: 19px;
+    }
+    .headermenu17 .submenu-button.submenu-opened:after {
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f106';
+        color: #333333;
+    }
+    .headermenu17 > ul > li.has-sub > a
+    {
+        padding-right: 46px;
+    }
+
+    .headermenu17 > ul > li.has-sub:hover .submenu-button:after
+    {
+        color: #333333;
+    }
+}
+
+.headermenu21 .logo
+{
+    display: none;
+}
+
+.headermenu21
+{
+    display: -webkit-box;
+    display: -moz-box;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-flex-flow: row;
+    -ms-flex-flow: row;
+    flex-flow: row;
+}
+
+.headermenu21 ul,
+.headermenu21 ul li,
+.headermenu21 ul li a,
+.headermenu21 #head-mobile {
+    border: 0;
+    list-style: none;
+    line-height: 1;
+    display: block;
+    position: relative;
+    margin: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+.headermenu21 #head-mobile {
+    display: none
+}
+.headermenu21 > ul > li {
+    float: left
+}
+.headermenu21 > ul > li > a {    
+    text-decoration: none;
+    color: #ffffff;
+    padding: 20px 22px;
+    font-size: 15px;
+    background-color: rgba(0,0,0,0);
+    transition: all 0.2s ease-in-out;
+    -webkit-transition: all 0.2s ease-in-out;
+    -moz-transition: all 0.2s ease-in-out;
+}
+.headermenu21 > ul > li:hover > a {
+    color: #ffffff;
+    background-color: rgba(0,0,0,0.2);
+}
+.headermenu21 > ul > li.has-sub > a {
+    padding-right: 36px
+}
+.headermenu21 > ul > li.has-sub > a:after {
+    position: absolute;
+    top: 21px;
+    right: 22px;
+    font-size: 14px;
+    font-family: FontAwesome;
+    content: '\f0d7';
+    color: #ffffff;
+}
+.headermenu21 > ul > li.has-sub:hover > a:after 
+{
+    color: #ffffff;
+}
+
+.headermenu21 ul ul 
+{
+    position: absolute;
+    left: auto;
+    opacity: 0;    
+    z-index: -1;
+    visibility: hidden;
+	box-shadow: 0 5px 11px 0 rgba(0,0,0,.27);
+    transform: translateY(60px);
+    transition: all 0.6s ease-in-out;
+}
+
+.headermenu21 ul ul li 
+{
+    -webkit-transition: all .25s ease;
+    -ms-transition: all .25s ease;
+    transition: all .25s ease;
+    border-bottom: 1px solid rgba(0,0,0,1);
+    background: rgba(255,255,255,0.96);
+}
+
+.headermenu21 li:hover > ul 
+{
+    left: auto;
+    visibility: visible;
+    opacity: 1;
+    z-index: 1;
+    transform: translateY(0px);
+}
+
+.headermenu21 li:hover > ul > li 
+{
+    height: auto;
+}
+
+.headermenu21 ul ul ul 
+{
+    margin-left: 100%;
+    top: 0;
+}
+
+.headermenu21 .menuspecclass
+{
+    margin-right: auto;
+    right: 100%;
+    margin-left: -100%;
+}
+
+.headermenu21 ul ul li a 
+{
+    min-width: 200px;
+    white-space: nowrap;
+    text-decoration: none;
+    color: #333333;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+    -webkit-transition: all 0.2s ease-in-out;
+    -moz-transition: all 0.2s ease-in-out;
+}
+
+.headermenu21 ul ul li:hover
+{
+    background: rgba(255,255,255,1);
+}
+
+.headermenu21 ul ul li.has-sub > a:after 
+{
+    position: absolute;
+    top: 12px;
+    right: 11px;
+    font-size: 14px;
+    font-family: FontAwesome;
+    content: '\f0da';
+    color: #333333;
+}
+
+@media screen and (max-width: 991px) {    
+    .headermenu21 .logo 
+    {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        float: none;
+        position: relative;
+        display: block;
+    }
+    .headermenu21 .logo a
+    {
+        color: white;
+        padding: 10px;
+        display: inline-block;
+        font-size: 20px;
+    }
+    .headermenu21 nav {
+        width: 100%;
+    }
+    .headermenu21 {
+        width: 100%;
+        display: block !important;
+    }
+    .headermenu21 ul {
+        width: 100%;
+        display: none
+    }
+    .headermenu21 ul li {
+        width: 100%;
+        border-top: 1px solid #AFAFAF;
+        border-bottom: none !important;
+    }
+
+    .headermenu21 ul ul li,
+    .headermenu21 li:hover > ul > li {
+        height: auto
+    }
+    .headermenu21 ul li a,
+    .headermenu21 ul ul li a {
+        width: 100%;
+        border-bottom: 0;
+        padding: 14px 10px;
+    }
+    .headermenu21 > ul > li {
+        float: none
+    }
+    .headermenu21 ul ul li a {
+        padding-left: 25px
+    }
+    .headermenu21 ul ul ul li a {
+        padding-left: 35px
+    }
+    .headermenu21 ul ul li a {
+        color: #333333;
+        background: none;
+    }
+    .headermenu21 ul ul li:hover > a,
+    .headermenu21 ul ul li.active > a {
+        color: #333333;
+        background-color: transparent;
+    }
+    .headermenu21 ul ul,
+    .headermenu21 ul ul ul {
+        position: relative;
+        left: 0;
+        bottom: 0px;
+        top: 0;
+        width: 100%;
+        transform: translateY(0);
+        margin: 0;
+        text-align: left;
+        padding-bottom: 0px;
+        padding-top: 0px;
+        opacity: 1;
+        z-index: 1;
+        visibility: visible;
+        transition: all 0s ease-in-out;
+    }
+    .headermenu21 li:hover > ul 
+    {
+        bottom: 0px;
+    }
+    .headermenu21 > ul > li.has-sub > a:after,
+    .headermenu21 > ul > li.has-sub > a:before,
+    .headermenu21 ul ul > li.has-sub > a:after,
+    .headermenu21 ul ul > li.has-sub > a:before {
+        display: none
+    }
+    .headermenu21 #head-mobile {
+        display: block;
+        padding: 12px;
+        color: #ddd;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 400;
+    }
+    .headermenu21 .ddmenu-button {
+        width: 55px;
+        height: 46px;
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        z-index: 8;
+    }
+    .headermenu21 .ddmenu-button:after {
+        position: absolute;
+        top: 22px;
+        right: 20px;
+        display: block;
+        height: 8px;
+        width: 20px;
+        border-top: 2px solid #ffffff;
+        border-bottom: 2px solid #ffffff;
+        content: ''
+    }
+    .headermenu21 .ddmenu-button:before {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        position: absolute;
+        top: 16px;
+        right: 20px;
+        display: block;
+        height: 2px;
+        width: 20px;
+        background: #ffffff;
+        content: ''
+    }
+    .headermenu21 .ddmenu-button.menu-opened:after {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        top: 23px;
+        border: 0;
+        height: 2px;
+        width: 19px;
+        background: #ffffff;
+        -webkit-transform: rotate(45deg);
+        -moz-transform: rotate(45deg);
+        -ms-transform: rotate(45deg);
+        -o-transform: rotate(45deg);
+        transform: rotate(45deg)
+    }
+    .headermenu21 .ddmenu-button.menu-opened:before {
+        top: 23px;
+        background: #ffffff;
+        width: 19px;
+        -webkit-transform: rotate(-45deg);
+        -moz-transform: rotate(-45deg);
+        -ms-transform: rotate(-45deg);
+        -o-transform: rotate(-45deg);
+        transform: rotate(-45deg)
+    }
+    .headermenu21 .submenu-button {
+        position: absolute;
+        z-index: 99;
+        right: 0;
+        top: 0;
+        display: block;
+        border-left: 1px solid #afafaf;
+        height: 44px;
+        width: 46px;
+        cursor: pointer
+    }
+    .headermenu21 .submenu-button.submenu-opened {
+        background: transparent;
+    }
+    .headermenu21 ul ul .submenu-button {
+        height: 100%;
+        width: 46px
+    }
+    .headermenu21 .submenu-button:after {
+        position: absolute;
+        top: 14px;
+        right: 19px;
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f0d7';
+        color: #ffffff;
+    }
+    .headermenu21 ul ul .submenu-button:after {
+        top: 14px;
+        right: 19px;
+        color: #333333;
+    }
+    .headermenu21 .submenu-button.submenu-opened:after {
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f0d8';
+        color: #ffffff;
+    }
+    .headermenu21 ul ul .submenu-button.submenu-opened:after {
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f0d8';
+        color: #333333;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+/*-----------------------------------------------------------------------------------------------------------------------------
+Header 22
+-----------------------------------------------------------------------------------------------------------------------------*/
+
+.headermenu22 .logo
+{
+    display: none;
+}
+
+.headermenu22
+{
+    display: block;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+.headermenu22 ul,
+.headermenu22 ul li,
+.headermenu22 ul li a,
+.headermenu22 #head-mobile {
+    border: 0;
+    list-style: none;
+    line-height: 1;
+    display: block;
+    position: relative;
+    margin: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+.headermenu22:after,
+.headermenu22 > ul:after {
+    content: ".";
+    display: block;
+    clear: both;
+    visibility: hidden;
+    line-height: 0;
+    height: 0
+}
+.headermenu22 #head-mobile {
+    display: none
+}
+.headermenu22 > ul > li {
+    float: left;
+    position: relative;
+    z-index: 9999;
+}
+.headermenu22 > ul > li > a {    
+    text-decoration: none;
+    color: #333333;
+    letter-spacing: .025em;
+    padding: 18px 22px;
+    font-size: 14px;
+    position: relative;
+}
+
+.headermenu22 ul ul 
+{
+    z-index: 9999;
+    position: absolute;
+    left: auto;
+    opacity: 0;
+    visibility: hidden;
+    text-align: left;
+    background: #f7f7f7;
+    padding: 20px 25px 20px 25px;
+    border-top: 2px solid #e0e0e0;
+    border-bottom: 2px solid #e0e0e0;
+    border-radius: 4px;
+    margin-left: 0px;
+    box-shadow: 0 0 13px 0 rgba(0, 0, 0, 0.13);
+    -webkit-transform-origin: 0 0;
+    -moz-transform-origin: 0 0;
+    -ms-transform-origin: 0 0;
+    transform-origin: 0 0;
+    -webkit-transform: scaleY(0.001);
+    -moz-transform: scaleY(0.001);
+    -ms-transform: scaleY(0.001);
+    transform: scaleY(0.001);
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    transition: all 0.4s ease-in-out;
+    -webkit-transition-delay: 0.1s;
+    -moz-transition-delay: 0.1s;
+    -o-transition-delay: 0.1s;
+    transition-delay: 0.1s;
+}
+
+.headermenu22 li:hover > ul 
+{
+    left: auto;
+    visibility: visible;
+    opacity: 1;    
+    -webkit-transform: scaleY(1);
+    -moz-transform: scaleY(1);
+    -ms-transform: scaleY(1);
+    transform: scaleY(1);
+}
+
+.headermenu22 ul ul li + li
+{
+    margin-top: 24px;
+}
+
+.headermenu22 ul ul li a
+{
+    min-width: 160px;
+    padding-right: 16px;
+    white-space: nowrap;
+    text-decoration: none;
+    color: #333333;
+    font-size: 14px;
+    position: relative;
+    -webkit-transition: all 0.6s ease-in-out;
+    -moz-transition: all 0.6s ease-in-out;
+    -o-transition: all 0.6s ease-in-out;
+    transition: all 0.6s ease-in-out;
+}
+
+.headermenu22 ul ul li a:before
+{
+    position: absolute;
+    top: -3px;
+    left: -4px;
+    content: '\f105';
+    font-family: 'FontAwesome';
+    font-size: 16px;
+    line-height: inherit;
+    color: #333333;
+    opacity: 0;
+    visibility: hidden;
+    -webkit-transition: all 0.6s ease-in-out;
+    -moz-transition: all 0.6s ease-in-out;
+    -o-transition: all 0.6s ease-in-out;
+    transition: all 0.6s ease-in-out;
+}
+
+.headermenu22 ul ul li a:hover
+{
+    padding-left: 16px;
+    padding-right: 0px;
+    color: #333333;
+}
+
+.headermenu22 ul ul li a:hover::before
+{
+    visibility: visible;
+    opacity: 1;
+    left: 0px;
+}
+
+.headermenu22 ul ul ul 
+{
+    margin-left: 100%;
+    top: 0;
+    left: 25px;
+    -webkit-transition-delay: 0.4s;
+    transition-delay: 0.4s;
+}
+
+.headermenu22 li li:hover > ul
+{
+    visibility: visible;
+    opacity: 1;
+    top: 0;
+    left: 25px;
+    -webkit-transition-delay: 0.2s;
+    transition-delay: 0.2s;
+}
+
+.headermenu22 .menuspecclass,
+.headermenu22 li li:hover > ul.menuspecclass
+{
+    margin-right: auto !important;
+    right: calc( 100% + 25px ) !important;
+    margin-left: -100% !important;
+    left: auto !important;
+}
+
+
+
+
+@media screen and (max-width: 991px) {    
+    .headermenu22 .logo 
+    {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        float: none;
+        position: relative;
+        display: block;
+        text-align: left;
+    }
+    .headermenu22 .logo a
+    {
+        color: #333333;
+        padding: 10px;
+        display: inline-block;
+        font-size: 16px;
+    }
+    .headermenu22 nav {
+        width: 100%;
+    }
+    .headermenu22 {
+        width: 100%;
+        display: block !important;
+        background: #efefef;
+    }
+    .headermenu22 ul {
+        width: 100%;
+        display: none
+    }
+    .headermenu22 ul li {
+        width: 100%;
+        border-top: 1px solid #333333;
+    }
+    .headermenu22 ul li:before,.headermenu22 ul li:after
+    {
+        display: none;
+    }
+
+    .headermenu22 ul ul li,
+    .headermenu22 li:hover > ul > li {
+        height: auto
+    }
+    .headermenu22 ul li a,
+    .headermenu22 ul ul li a {
+        width: 100%;
+        border-bottom: 0;
+        padding: 14px 10px;
+        text-align: left;
+    }
+    .headermenu22 ul li a:before
+    {
+        display: none;
+    }
+    .headermenu22 ul li:hover a
+    {
+        color: #333333;
+    }
+    .headermenu22 > ul > li {
+        float: none
+    }
+    .headermenu22 ul ul li a,#cssmenu ul ul li a:hover {
+        padding-left: 25px
+    }
+    .headermenu22 ul ul ul li a,#cssmenu ul ul ul li a:hover {
+        padding-left: 35px
+    }
+    .headermenu22 ul ul li a {
+        color: #333333;
+    }
+    .headermenu22 ul ul li:hover > a,
+    .headermenu22 ul ul li.active > a {
+        color: #333333;
+    }
+    .headermenu22 ul ul,
+    .headermenu22 ul ul ul {
+        position: relative;
+        left: 0;
+        bottom: 0px;
+        top: 0;
+        width: 100%;
+        transform: translateY(0);
+        margin: 0;
+        text-align: left;
+        padding-bottom: 0px;
+        padding-top: 0px;
+        opacity: 1;
+        z-index: 1;
+        visibility: visible;
+        border: none;
+        background: transparent;
+        padding: 0;
+        box-shadow: none;
+        transition: all 0s ease-in-out;
+        transition-delay: 0s;
+    }
+
+    .headermenu22 ul ul li + li
+    {
+        margin: 0;
+    }
+
+    .headermenu22 li:hover ul 
+    {
+        bottom: 0px;
+        left: 0 !important;
+        -webkit-transform: translateY(0px);
+        -moz-transform: translateY(0px);
+        -ms-transform: translateY(0px);
+        transform: translateY(0px); 
+        transition: all 0s ease-in-out;
+        transition-delay: 0s !important;
+    }
+    .headermenu22 > ul > li.has-sub > a:after,
+    .headermenu22 > ul > li.has-sub > a:before,
+    .headermenu22 ul ul > li.has-sub > a:after,
+    .headermenu22 ul ul > li.has-sub > a:before {
+        display: none
+    }
+    .headermenu22 #head-mobile {
+        display: block;
+        padding: 12px;
+        color: #333333;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 400;
+    }
+    .headermenu22 .ddmenu-button {
+        width: 55px;
+        height: 46px;
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        z-index: 8;
+    }
+    .headermenu22 .ddmenu-button:after {
+        position: absolute;
+        top: 22px;
+        right: 20px;
+        display: block;
+        height: 8px;
+        width: 20px;
+        border-top: 2px solid #333333;
+        border-bottom: 2px solid #333333;
+        content: ''
+    }
+    .headermenu22 .ddmenu-button:before {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        position: absolute;
+        top: 16px;
+        right: 20px;
+        display: block;
+        height: 2px;
+        width: 20px;
+        background: #333333;
+        content: ''
+    }
+    .headermenu22 .ddmenu-button.menu-opened:after {
+        -webkit-transition: all .3s ease;
+        -ms-transition: all .3s ease;
+        transition: all .3s ease;
+        top: 23px;
+        border: 0;
+        height: 2px;
+        width: 19px;
+        background: #333333;
+        -webkit-transform: rotate(45deg);
+        -moz-transform: rotate(45deg);
+        -ms-transform: rotate(45deg);
+        -o-transform: rotate(45deg);
+        transform: rotate(45deg)
+    }
+    .headermenu22 .ddmenu-button.menu-opened:before {
+        top: 23px;
+        background: #333333;
+        width: 19px;
+        -webkit-transform: rotate(-45deg);
+        -moz-transform: rotate(-45deg);
+        -ms-transform: rotate(-45deg);
+        -o-transform: rotate(-45deg);
+        transform: rotate(-45deg)
+    }
+    .headermenu22 .submenu-button {
+        position: absolute;
+        z-index: 99;
+        right: 0;
+        top: 0;
+        display: block;
+        border-left: 1px solid #333333;
+        height: 42px;
+        width: 46px;
+        cursor: pointer;
+    }
+    .headermenu22 ul ul .submenu-button
+    {
+        height: 42px;
+    }
+    .headermenu22 .submenu-button:after {
+        position: absolute;
+        top: 14px;
+        right: 19px;
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f107';
+        color: #333333;
+    }
+    .headermenu22 ul ul .submenu-button:after {
+        top: 14px;
+        right: 19px;
+    }
+    .headermenu22 .submenu-button.submenu-opened:after {
+        font-size: 14px;
+        font-family: FontAwesome;
+        content: '\f106';
+        color: #333333;
+    }
+    .headermenu22 > ul > li.has-sub > a
+    {
+        padding-right: 46px;
+    }
+
+    .headermenu22 > ul > li.has-sub:hover .submenu-button:after
+    {
+        color: #333333;
+    }
+}

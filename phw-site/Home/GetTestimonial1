@@ -1,0 +1,84 @@
+
+<!--Testimonials 1-->
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 text-center">
+                    <h2 class="testi-title" style="color: #ffffff; font-size: 30px;">
+                        Client Testimonials</h2>
+            </div>
+            <div class="clearfix">
+            </div>
+            <div class="col-md-12">
+                <ul id="testimonial1" style="margin: 0px;">
+                        <li>
+                            <div class="client-say js-equal-height2">
+                                <img src="/Theme/10/assets/images/start-quote.png" class="start-quote"
+                                        alt="" />
+                                <img src="/Theme/10/assets/images/end-quote.png" class="end-quote"
+                                        alt="" />
+                                <div class="client-detail">
+                                        <div class="client-image">
+                                            <img src="/Content/planhappywealth.com/Mngt/RealImage/203510266woman (1).png" style="height: 80px; width: 80px;" class="img-circle"  alt="">
+                                        </div>
+                                    <div class="client-name">
+                                        Pratibha T. <span>Investor</span>
+                                    </div>
+                                </div>
+                                <div class="client-msg">
+                                    Plan Happy Wealth is helping in identifying financial goals and preparing investment plans according to them. Their personalized advice and always ready-to-help approach is very helpful for me to intake financial decisions.
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="client-say js-equal-height2">
+                                <img src="/Theme/10/assets/images/start-quote.png" class="start-quote"
+                                        alt="" />
+                                <img src="/Theme/10/assets/images/end-quote.png" class="end-quote"
+                                        alt="" />
+                                <div class="client-detail">
+                                        <div class="client-image">
+                                            <img src="/Content/planhappywealth.com/Mngt/RealImage/176men.png" style="height: 80px; width: 80px;" class="img-circle"  alt="">
+                                        </div>
+                                    <div class="client-name">
+                                        Erica D&#39;souza <span></span>
+                                    </div>
+                                </div>
+                                <div class="client-msg">
+                                    &quot;I’m a life and leadership coach. I spend my time investing in people and their development.
+
+Growing my practice, like any other solo business owner, takes up a lot of my bandwidth. As a result, my own investment in myself suffered, that is - my financial planning and independence.
+
+That’s where Seema came in. She knows when to push and when to pause - a unique skill for a wealth and finance coach. Her flexibility, always being there, and sound advice has helped me reimagine my business and my life.&quot;
+                                </div>
+                            </div>
+                        </li>
+                </ul>
+                <script type="text/javascript">
+                    $(document).ready(function () {
+                        $("#testimonial1").flexisel({
+                            visibleItems: 1,
+                            animationSpeed: 1000,
+                            autoPlay: true,
+                            autoPlaySpeed: 10000,
+                            pauseOnHover: true,
+                            enableResponsiveBreakpoints: true,
+                            responsiveBreakpoints: {
+                                portrait: {
+                                    changePoint: 480,
+                                    visibleItems: 1
+                                },
+                                landscape: {
+                                    changePoint: 640,
+                                    visibleItems: 1
+                                },
+                                tablet: {
+                                    changePoint: 768,
+                                    visibleItems: 1
+                                }
+                            }
+                        });
+                    });
+                </script>
+            </div>
+        </div>
+    </div>

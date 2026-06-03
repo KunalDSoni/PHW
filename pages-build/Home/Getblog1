@@ -1,0 +1,77 @@
+
+<!--Client 1-->
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 text-center">
+                    <h2 class="hc-title">
+                        Our Blog
+                    </h2>
+            </div>
+                        <div class="col-sm-4 blog-space">
+                            <div class="blog-img">
+                                <a href="/PHW/Home/Blogdetailsanc/275/charts-colours-and-cognitive-traps-how-visuals-shape-investor-choices">
+                                    <img src="https://newapps.anchoredge.in/branding/Content/Blogimage/RealImage/1780133997ChartsandColours.png" class="img-responsive" alt="" />
+                                </a><span class="meta-date"><i class="fa fa-calendar"></i>&nbsp;&nbsp; May 30,2026</span>
+                            </div>
+                            <div class="clearfix">
+                            </div>
+                            <h4>
+                                <a href="/PHW/Home/Blogdetailsanc/275/charts-colours-and-cognitive-traps-how-visuals-shape-investor-choices" class="blogtitle">Charts Colours and Cognitive Traps How Visuals Shape Investor Choices</a>
+                            </h4>
+                            <div class="clearfix">
+                            </div>
+                            <p>
+                                Charts Colours and Cognitive Traps How Visuals Shape Investor Choices
+                            </p>
+                            <div class="clearfix">
+                            </div>
+                            <a href="/PHW/Home/Blogdetailsanc/275/charts-colours-and-cognitive-traps-how-visuals-shape-investor-choices" class="btn btn-default" style="background-color: #dddddd;">
+                                Read More
+                            </a>
+                        </div>
+                        <div class="col-sm-4 blog-space">
+                            <div class="blog-img">
+                                <a href="/PHW/Home/Blogdetailsanc/274/the-creator-economy-pays-fast-wealth-builds-slow">
+                                    <img src="https://newapps.anchoredge.in/branding/Content/Blogimage/RealImage/1779179265CreatorEconomy3.png" class="img-responsive" alt="" />
+                                </a><span class="meta-date"><i class="fa fa-calendar"></i>&nbsp;&nbsp; May 19,2026</span>
+                            </div>
+                            <div class="clearfix">
+                            </div>
+                            <h4>
+                                <a href="/PHW/Home/Blogdetailsanc/274/the-creator-economy-pays-fast-wealth-builds-slow" class="blogtitle">The Creator Economy Pays Fast, Wealth Builds Slow</a>
+                            </h4>
+                            <div class="clearfix">
+                            </div>
+                            <p>
+                                The Creator Economy Pays Fast, Wealth Builds Slow
+                            </p>
+                            <div class="clearfix">
+                            </div>
+                            <a href="/PHW/Home/Blogdetailsanc/274/the-creator-economy-pays-fast-wealth-builds-slow" class="btn btn-default" style="background-color: #dddddd;">
+                                Read More
+                            </a>
+                        </div>
+                        <div class="col-sm-4 blog-space">
+                            <div class="blog-img">
+                                <a href="/PHW/Home/Blogdetailsanc/272/five-quotes-that-reveal-how-great-investors-actually-think">
+                                    <img src="https://newapps.anchoredge.in/branding/Content/Blogimage/RealImage/1776408453FiveQuotes.png" class="img-responsive" alt="" />
+                                </a><span class="meta-date"><i class="fa fa-calendar"></i>&nbsp;&nbsp; April 17,2026</span>
+                            </div>
+                            <div class="clearfix">
+                            </div>
+                            <h4>
+                                <a href="/PHW/Home/Blogdetailsanc/272/five-quotes-that-reveal-how-great-investors-actually-think" class="blogtitle">Five Quotes That Reveal How Great Investors Actually Think</a>
+                            </h4>
+                            <div class="clearfix">
+                            </div>
+                            <p>
+                                Five Quotes That Reveal How Great Investors Actually Think
+                            </p>
+                            <div class="clearfix">
+                            </div>
+                            <a href="/PHW/Home/Blogdetailsanc/272/five-quotes-that-reveal-how-great-investors-actually-think" class="btn btn-default" style="background-color: #dddddd;">
+                                Read More
+                            </a>
+                        </div>
+        </div>
+    </div>

@@ -1,0 +1,91 @@
+
+<!--Client 1-->
+    <div class="container vclient-space">
+        <div class="row">
+            <div class="col-md-12 text-center">
+                    <h2 class="hc-title">
+                        Associate With</h2>
+            </div>
+            <div class="clearfix">
+            </div>
+            <div class="col-md-12">
+                <ul id="allclients" class="scrollclients">
+                        <li>
+                            <img src="/PHW/Content/planhappywealth.com/Mngt/RealImage/1402.png" class="img-responsive" alt="">
+                        </li>
+                        <li>
+                            <img src="/PHW/Content/planhappywealth.com/Mngt/RealImage/4063.jpg" class="img-responsive" alt="">
+                        </li>
+                        <li>
+                            <img src="/PHW/Content/planhappywealth.com/Mngt/RealImage/9524.png" class="img-responsive" alt="">
+                        </li>
+                        <li>
+                            <img src="/PHW/Content/planhappywealth.com/Mngt/RealImage/935.jpg" class="img-responsive" alt="">
+                        </li>
+                        <li>
+                            <img src="/PHW/Content/planhappywealth.com/Mngt/RealImage/2496.jpg" class="img-responsive" alt="">
+                        </li>
+                        <li>
+                            <img src="/PHW/Content/planhappywealth.com/Mngt/RealImage/5027.jpg" class="img-responsive" alt="">
+                        </li>
+                        <li>
+                            <img src="/PHW/Content/planhappywealth.com/Mngt/RealImage/2978.jpg" class="img-responsive" alt="">
+                        </li>
+                        <li>
+                            <img src="/PHW/Content/planhappywealth.com/Mngt/RealImage/2229.jpg" class="img-responsive" alt="">
+                        </li>
+                        <li>
+                            <img src="/PHW/Content/planhappywealth.com/Mngt/RealImage/73610.jpg" class="img-responsive" alt="">
+                        </li>
+                        <li>
+                            <img src="/PHW/Content/planhappywealth.com/Mngt/RealImage/20311.jpg" class="img-responsive" alt="">
+                        </li>
+                        <li>
+                            <img src="/PHW/Content/planhappywealth.com/Mngt/RealImage/84112.jpg" class="img-responsive" alt="">
+                        </li>
+                        <li>
+                            <img src="/PHW/Content/planhappywealth.com/Mngt/RealImage/43513.jpg" class="img-responsive" alt="">
+                        </li>
+                        <li>
+                            <img src="/PHW/Content/planhappywealth.com/Mngt/RealImage/88814.jpg" class="img-responsive" alt="">
+                        </li>
+                        <li>
+                            <img src="/PHW/Content/planhappywealth.com/Mngt/RealImage/66915.jpg" class="img-responsive" alt="">
+                        </li>
+                    </ul>
+                
+            </div>
+        </div>
+    </div>    
+    <script>
+        $(document).ready(function () {
+            $("#allclients").flexisel({
+                visibleItems: 8,
+                animationSpeed: 1000,
+                autoPlay: true,
+                autoPlaySpeed: 3000,
+                pauseOnHover: true,
+                enableResponsiveBreakpoints: true,
+                responsiveBreakpoints: {
+                    mobile: {
+                        changePoint: 500,
+                        visibleItems: 3
+                    },
+                    portrait: {
+                        changePoint: 600,
+                        visibleItems: 4
+                    },
+                    landscape: {
+                        changePoint: 767,
+                        visibleItems: 5
+                    },
+                    tablet: {
+                        changePoint: 991,
+                        visibleItems: 6
+                    }
+                }
+            });
+        });
+    </script>
+    <div class="clearfix">
+    </div>
